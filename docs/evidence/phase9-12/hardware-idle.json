@@ -1,0 +1,37 @@
+﻿{
+    "measuredAt":  "2026-12-05T13:12:37.2459393+05:30",
+    "state":  "idle after reset + seed (5 patients, 4 studies, 85 instances)",
+    "totalRamMB":  7877,
+    "freeRamMB":  747,
+    "backend":  {
+                    "workingSetMB":  23,
+                    "privateMB":  284,
+                    "jvmFlags":  "-Xmx256m -Xss512k -XX:MaxMetaspaceSize=160m -XX:+UseSerialGC -XX:TieredStopAtLevel=1"
+                },
+    "orthanc":  {
+                    "workingSetMB":  15,
+                    "privateMB":  93
+                },
+    "postgres":  {
+                     "workingSetMB":  81,
+                     "processes":  12,
+                     "privateMB":  49
+                 },
+    "dataDirMB":  90,
+    "backendJarMB":  78,
+    "unrelatedLargeProcesses":  [
+                                    "Antigravity IDE 477 MB",
+                                    "chrome 417 MB",
+                                    "chrome 705 MB",
+                                    "chrome 407 MB",
+                                    "chrome 649 MB",
+                                    "claude 482 MB",
+                                    "Code 404 MB",
+                                    "Code 362 MB",
+                                    "firefox 545 MB",
+                                    "firefox 419 MB",
+                                    "java 1132 MB",
+                                    "java 781 MB",
+                                    "node 360 MB"
+                                ]
+}

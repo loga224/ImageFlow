@@ -1,0 +1,127 @@
+{
+    "startedAt":  "2026-12-04T09:02:51.3217681+05:30",
+    "steps":  {
+                  "1 Start local Orthanc":  {
+                                                "seconds":  0.036,
+                                                "exit":  0
+                                            },
+                  "2 Verify Orthanc health (authenticated, unauthenticated refused, DICOMweb loaded)":  {
+                                                                                                            "seconds":  0.18,
+                                                                                                            "exit":  0
+                                                                                                        },
+                  "3 Prepare fictional study + 4. step-1 manifest":  {
+                                                                         "seconds":  0.912,
+                                                                         "exit":  0
+                                                                     },
+                  "5 DICOM C-ECHO":  {
+                                         "seconds":  0.452,
+                                         "exit":  0
+                                     },
+                  "6-8 Associate, C-STORE all instances, record responses":  {
+                                                                                 "seconds":  1.812,
+                                                                                 "exit":  0
+                                                                             },
+                  "9-13 Detect study, retrieve metadata, verify identity and expected vs received SOP UIDs":  {
+                                                                                                                  "seconds":  3.851,
+                                                                                                                  "exit":  0
+                                                                                                              },
+                  "14 DICOMweb QIDO-RS / WADO-RS retrieval (server-side)":  {
+                                                                                "seconds":  1.743,
+                                                                                "exit":  0
+                                                                            }
+              },
+    "studyInstanceUid":  "2.25.195211101770283180854786307332963230860",
+    "run":  "simulator\\runs\\47bad283-0311-437e-941b-85cde4f4ec79",
+    "simulatorResult":  {
+                            "expected":  64,
+                            "success":  64,
+                            "warning":  0,
+                            "failure":  0,
+                            "notSent":  0,
+                            "transmitted":  64
+                        },
+    "verification":  {
+                         "studyInstanceUid":  "2.25.195211101770283180854786307332963230860",
+                         "orthancStudyId":  "d598f69c-fd541579-00e386e0-e1b4a035-cf82777f",
+                         "identity":  {
+                                          "reason":  "ORDER_ALREADY_LINKED",
+                                          "orderNumber":  "null",
+                                          "dicomPatientId":  "NH10025",
+                                          "dicomAccession":  "ACC-5001",
+                                          "patientKey":  "null",
+                                          "dicomIssuer":  "IMAGEFLOW-DEMO",
+                                          "state":  "CONFLICT"
+                                      },
+                         "completeness":  {
+                                              "reason":  "null",
+                                              "state":  "VERIFIED_COMPLETE",
+                                              "flags":  ""
+                                          },
+                         "receivedInstances":  64,
+                         "orthancInstancesNow":  64,
+                         "manifestId":  "47bad283-0311-437e-941b-85cde4f4ec79",
+                         "expectedInstances":  64,
+                         "expectedSopUidsVerifiedInOrthanc":  64,
+                         "missingSopUids":  [
+
+                                            ],
+                         "unexpectedSopUids":  [
+
+                                               ],
+                         "simulatorReportedFailures":  0,
+                         "contentCheck":  {
+                                              "checked":  64,
+                                              "mismatched":  64,
+                                              "mismatchedSopUids":  [
+                                                                        "2.25.209040656401910492243597336371144859593",
+                                                                        "2.25.113357274839265174716123698581895197525",
+                                                                        "2.25.235235552129118916079557534654976765688",
+                                                                        "2.25.318655664886763397546795834977164776062",
+                                                                        "2.25.253392679800830594207479991152763204377",
+                                                                        "2.25.262355118014384324708439249785737974590",
+                                                                        "2.25.138439179401574995989454826825197426674",
+                                                                        "2.25.118169845406107121265040939533704645427",
+                                                                        "2.25.48564315995290580347143941133496293143",
+                                                                        "2.25.25974513162160105284651888920090436800"
+                                                                    ]
+                                          },
+                         "status":  "VERIFIED_COMPLETE",
+                         "verificationSeconds":  1.8290776
+                     },
+    "dicomweb":  {
+                     "qidoStudies":  {
+                                         "matches":  1,
+                                         "contentType":  "application/dicom+json",
+                                         "status":  200,
+                                         "ms":  80
+                                     },
+                     "qidoSeries":  {
+                                        "matches":  1,
+                                        "contentType":  "application/dicom+json",
+                                        "status":  200,
+                                        "ms":  4
+                                    },
+                     "qidoInstances":  {
+                                           "matches":  64,
+                                           "contentType":  "application/dicom+json",
+                                           "status":  200,
+                                           "ms":  86
+                                       },
+                     "wadoMetadata":  {
+                                          "ms":  51,
+                                          "contentType":  "application/dicom+json",
+                                          "bytes":  314540,
+                                          "status":  200,
+                                          "instances":  64
+                                      },
+                     "wadoInstance":  {
+                                          "ms":  7,
+                                          "contentType":  "multipart/related; type=\"application/dicom\"; boundary=205bfdb0-9d37-4327-9108-49048a002feb-e466dd79-ba9e-4752-9a86-9353a31aa",
+                                          "bytes":  132914,
+                                          "status":  200,
+                                          "containsDicomPart10":  true
+                                      },
+                     "ok":  true
+                 },
+    "result":  "SUCCESS"
+}

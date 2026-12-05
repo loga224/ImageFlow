@@ -1,0 +1,76 @@
+{
+ "startedAt": "2026-12-05T07:49:17.925Z",
+ "steps": [
+  {
+   "step": "1 technician signs in through the login form",
+   "ok": true,
+   "seconds": 0.923,
+   "detail": "Hello, Vikram"
+  },
+  {
+   "step": "2 wrong password is rejected with a message",
+   "ok": true,
+   "seconds": 0.535,
+   "detail": "Username or password is incorrect, or the account is temporarily locked after repeated failures."
+  },
+  {
+   "step": "3 technician signs in again",
+   "ok": true,
+   "seconds": 0.887,
+   "detail": "Hello, Vikram"
+  },
+  {
+   "step": "4 technician registers a fictional patient via the form",
+   "ok": true,
+   "seconds": 1.088,
+   "detail": {
+    "title": "MENON, Asha",
+    "id": "5f484fac-8fe1-412a-adac-58ce229924fb"
+   }
+  },
+  {
+   "step": "5 technician creates a CT order from the patient profile",
+   "ok": true,
+   "seconds": 0.655,
+   "detail": {
+    "toast": "Order ORD-5009 createdAccession ACC-5009 · CT Chest",
+    "orderNumber": "ORD-5009",
+    "accession": "ACC-5009",
+    "id": "9f3c64e3-7625-4a3f-9b89-34c108f4ef8a",
+    "status": "SCHEDULED"
+   }
+  },
+  {
+   "step": "6 simulator sends the CT study by real C-STORE (job file from the order)",
+   "ok": true,
+   "seconds": 3.434,
+   "detail": [
+    "Note: C-STORE responses are the receiver's claims; completeness is verified against the PACS, not here.",
+    "Transmission result reported to ImageFlow (HTTP 200)"
+   ]
+  },
+  {
+   "step": "7 study appears, linked and verified complete (polled through the API the UI uses)",
+   "ok": true,
+   "seconds": 5.696,
+   "detail": {
+    "id": "e80f400e-696c82aa-df408512-635e85c9-b774e3c3",
+    "seconds": 5.696,
+    "counts": "64/64"
+   }
+  },
+  {
+   "step": "8 technician sees the study detail: Linked + Verified complete, 64/64/64",
+   "ok": true,
+   "seconds": 0.701,
+   "detail": "64/64/64"
+  },
+  {
+   "step": "9 radiologist signs in; study is on the worklist",
+   "ok": false,
+   "error": "timeout waiting for: return location.pathname === '/dashboard' && (document.querySelector('#page-title')?.textContent || "
+  }
+ ],
+ "result": "FAILED",
+ "jsErrors": []
+}

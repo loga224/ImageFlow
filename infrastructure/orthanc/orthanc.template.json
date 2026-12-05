@@ -1,0 +1,57 @@
+{
+  "_comment": "ImageFlow local Orthanc configuration TEMPLATE (native Windows, user-level, loopback only). scripts/start-orthanc.ps1 renders it to %LOCALAPPDATA%\\ImageFlow\\orthanc\\orthanc.json with the secret from .env. Never commit the rendered file. Verified against Orthanc 1.13.1 default configuration keys (2026-12-04).",
+
+  "Name": "IMAGEFLOW_PACS",
+  "StorageDirectory": "__STORAGE_DIR__",
+  "IndexDirectory": "__INDEX_DIR__",
+  "StorageCompression": false,
+  "MaximumStorageSize": 2048,
+  "MaximumStorageMode": "Reject",
+  "MaximumPatientCount": 0,
+  "OverwriteInstances": false,
+  "StableAge": 60,
+  "SaveJobs": false,
+  "LogExportedResources": false,
+  "ConcurrentJobs": 1,
+  "MaximumStorageCacheSize": 16,
+  "TranscoderCacheSize": 16,
+  "SequentialDicomReaderWindowCapacity": 16,
+  "StorageLoaderThreadsCount": 1,
+
+  "HttpServerEnabled": true,
+  "HttpPort": 8042,
+  "RemoteAccessAllowed": false,
+  "AuthenticationEnabled": true,
+  "RegisteredUsers": { "imageflow-backend": "__ORTHANC_PASSWORD__" },
+  "HttpBindAddresses": [ "127.0.0.1" ],
+  "HttpThreadsCount": 10,
+  "WebDavEnabled": false,
+  "DeidentifyLogs": true,
+
+  "DicomServerEnabled": true,
+  "DicomAet": "IMAGEFLOW_PACS",
+  "DicomPort": 4242,
+  "DicomCheckCalledAet": true,
+  "DicomAlwaysAllowEcho": false,
+  "DicomAlwaysAllowStore": false,
+  "DicomAlwaysAllowFind": false,
+  "DicomAlwaysAllowGet": false,
+  "DicomAlwaysAllowMove": false,
+  "DicomCheckModalityHost": true,
+  "DicomModalities": {
+    "IFSIM_CT": { "AET": "IFSIM_CT", "Host": "127.0.0.1", "Port": 104, "AllowEcho": true, "AllowStore": true, "AllowFind": false, "AllowMove": false, "AllowGet": false },
+    "IFSIM_MR": { "AET": "IFSIM_MR", "Host": "127.0.0.1", "Port": 104, "AllowEcho": true, "AllowStore": true, "AllowFind": false, "AllowMove": false, "AllowGet": false },
+    "IFSIM_DX": { "AET": "IFSIM_DX", "Host": "127.0.0.1", "Port": 104, "AllowEcho": true, "AllowStore": true, "AllowFind": false, "AllowMove": false, "AllowGet": false }
+  },
+  "UnknownSopClassAccepted": false,
+
+  "Plugins": [ "__PLUGIN_DICOMWEB__", "__PLUGIN_OHIF__" ],
+  "DicomWeb": {
+    "Enable": true,
+    "Root": "/dicom-web/",
+    "EnableWado": false,
+    "Ssl": false,
+    "StudiesMetadata": "Full",
+    "SeriesMetadata": "Full"
+  }
+}

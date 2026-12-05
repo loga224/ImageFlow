@@ -1,0 +1,36 @@
+{
+ "login": 200,
+ "viewport": "1440x900",
+ "before": {
+  "wl": "W:\n400\nL:\n40",
+  "slice": "I:64 (1/0)",
+  "zoom": null,
+  "x": 844.53125,
+  "y": 513.5
+ },
+ "afterScroll": {
+  "wl": "W:\n400\nL:\n40",
+  "slice": "I:59 (6/64)",
+  "zoom": null,
+  "x": 844.53125,
+  "y": 513.5
+ },
+ "afterWindowLevel": {
+  "wl": "W:\n640\nL:\n200",
+  "slice": "I:59 (6/64)",
+  "zoom": null,
+  "x": 844.53125,
+  "y": 513.5
+ },
+ "afterZoom": {
+  "wl": "W:\n640\nL:\n200",
+  "slice": "I:59 (6/64)",
+  "zoom": null,
+  "x": 844.53125,
+  "y": 513.5
+ },
+ "scrollChangedSlice": true,
+ "windowLevelChanged": true,
+ "zoomChangedPixels": true,
+ "pass": true
+}

@@ -1,0 +1,52 @@
+{
+    "date":  "2026-12-04T09:35:59.6129149+05:30",
+    "missingIssuer":  {
+                          "pass":  true,
+                          "completeness":  "VERIFIED_COMPLETE",
+                          "reason":  "MISSING_ISSUER",
+                          "identity":  "UNMATCHED"
+                      },
+    "accessionConflict":  {
+                              "pass":  true,
+                              "reason":  "ACCESSION_PATIENT_MISMATCH",
+                              "identity":  "CONFLICT"
+                          },
+    "duplicateRetransmission":  {
+                                    "workflowEventsAfter":  19,
+                                    "orthancInstancesBefore":  213,
+                                    "pass":  true,
+                                    "instanceRefsBefore":  213,
+                                    "workflowEventsBefore":  19,
+                                    "orthancInstancesAfter":  213,
+                                    "simulatorExit":  0,
+                                    "instanceRefsAfter":  213
+                                },
+    "replay":  {
+                   "instanceRefs":  "213-\u003e213",
+                   "workflowEvents":  "19-\u003e19",
+                   "pass":  true,
+                   "checkpoint":  242
+               },
+    "sopCollision":  {
+                         "pass":  true,
+                         "originalStudy":  "CONFLICT/SOP_UID_COLLISION CONFLICT",
+                         "orthancResourcesForSopUid":  2,
+                         "collidingStudy":  "CONFLICT/SOP_UID_COLLISION CONFLICT",
+                         "cStoreStatus":  "0x0000"
+                     },
+    "contentConflict":  {
+                            "storedPixelMismatches":  0,
+                            "pass":  true,
+                            "note":  "Orthanc keeps the original object; the different content is not stored. A 0x0000 response means the conflict is invisible to the sender.",
+                            "checked":  64,
+                            "cStoreStatus":  "0x0000"
+                        },
+    "restart":  {
+                    "pass":  true,
+                    "studies":  "6-\u003e6",
+                    "newChangesAfterRestart":  0,
+                    "instances":  "214-\u003e214",
+                    "checkpoint":  "245-\u003e245"
+                },
+    "allPass":  true
+}

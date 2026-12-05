@@ -1,0 +1,6 @@
+﻿{
+    "command":  "IntegrationHarness status (JVM -Xmx128m SerialGC, embedded H2)",
+    "wallSeconds":  1.34,
+    "peakWorkingSetMB":  110.8,
+    "exit":  null
+}

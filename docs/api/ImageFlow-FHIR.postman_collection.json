@@ -1,0 +1,85 @@
+{
+  "info": {
+    "name": "ImageFlow FHIR R4 (read-only, demonstration)",
+    "description": "Executable examples for ImageFlow's /fhir API. Run 'Sign in' first: the session cookie (IFSESSION) is kept by Postman's cookie jar for the same host. Set the collection variables username/password (demo accounts; the password is IMAGEFLOW_DEMO_PASSWORD from your .env). Fictional data only.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://127.0.0.1:8080" },
+    { "key": "username", "value": "refdoc" },
+    { "key": "password", "value": "" },
+    { "key": "patientId", "value": "" },
+    { "key": "studyId", "value": "" },
+    { "key": "reportId", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "Sign in",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\"username\":\"{{username}}\",\"password\":\"{{password}}\"}" },
+        "url": "{{baseUrl}}/api/v1/auth/login"
+      },
+      "event": [{ "listen": "test", "script": { "exec": ["pm.test('signed in', () => pm.response.to.have.status(200));"] } }]
+    },
+    {
+      "name": "CapabilityStatement",
+      "request": { "method": "GET", "header": [{ "key": "Accept", "value": "application/fhir+json" }], "url": "{{baseUrl}}/fhir/metadata" },
+      "event": [{ "listen": "test", "script": { "exec": [
+        "pm.test('200 FHIR JSON', () => { pm.response.to.have.status(200); pm.expect(pm.response.headers.get('Content-Type')).to.include('application/fhir+json'); });",
+        "pm.test('R4', () => pm.expect(pm.response.json().fhirVersion).to.eql('4.0.1'));"
+      ] } }]
+    },
+    {
+      "name": "Search patients (my patients)",
+      "request": { "method": "GET", "header": [{ "key": "Accept", "value": "application/fhir+json" }], "url": "{{baseUrl}}/fhir/Patient?_count=5" },
+      "event": [{ "listen": "test", "script": { "exec": [
+        "const b = pm.response.json();",
+        "pm.test('searchset', () => pm.expect(b.type).to.eql('searchset'));",
+        "if (b.entry && b.entry.length) pm.collectionVariables.set('patientId', b.entry[0].resource.id);"
+      ] } }]
+    },
+    {
+      "name": "Search patient by identifier (system|value)",
+      "request": { "method": "GET", "header": [{ "key": "Accept", "value": "application/fhir+json" }],
+        "url": "{{baseUrl}}/fhir/Patient?identifier=urn:imageflow:patient-id:IMAGEFLOW-DEMO%7CNH10001" }
+    },
+    {
+      "name": "Read patient",
+      "request": { "method": "GET", "header": [{ "key": "Accept", "value": "application/fhir+json" }], "url": "{{baseUrl}}/fhir/Patient/{{patientId}}" },
+      "event": [{ "listen": "test", "script": { "exec": ["pm.test('Patient', () => pm.expect(pm.response.json().resourceType).to.eql('Patient'));"] } }]
+    },
+    {
+      "name": "Imaging studies of the patient",
+      "request": { "method": "GET", "header": [{ "key": "Accept", "value": "application/fhir+json" }], "url": "{{baseUrl}}/fhir/ImagingStudy?patient=Patient/{{patientId}}" },
+      "event": [{ "listen": "test", "script": { "exec": [
+        "const b = pm.response.json();",
+        "if (b.entry && b.entry.length) pm.collectionVariables.set('studyId', b.entry[0].resource.id);",
+        "pm.test('only available (verified, matched) studies', () => (b.entry || []).forEach(e => pm.expect(e.resource.status).to.eql('available')));"
+      ] } }]
+    },
+    {
+      "name": "Read imaging study",
+      "request": { "method": "GET", "header": [{ "key": "Accept", "value": "application/fhir+json" }], "url": "{{baseUrl}}/fhir/ImagingStudy/{{studyId}}" }
+    },
+    {
+      "name": "Final reports of the patient",
+      "request": { "method": "GET", "header": [{ "key": "Accept", "value": "application/fhir+json" }], "url": "{{baseUrl}}/fhir/DiagnosticReport?patient={{patientId}}&status=final" },
+      "event": [{ "listen": "test", "script": { "exec": [
+        "const b = pm.response.json();",
+        "if (b.entry && b.entry.length) pm.collectionVariables.set('reportId', b.entry[0].resource.id);",
+        "pm.test('final only', () => (b.entry || []).forEach(e => pm.expect(e.resource.status).to.eql('final')));"
+      ] } }]
+    },
+    {
+      "name": "Read diagnostic report",
+      "request": { "method": "GET", "header": [{ "key": "Accept", "value": "application/fhir+json" }], "url": "{{baseUrl}}/fhir/DiagnosticReport/{{reportId}}" }
+    },
+    {
+      "name": "Error example: unknown parameter -> OperationOutcome 400",
+      "request": { "method": "GET", "header": [{ "key": "Accept", "value": "application/fhir+json" }], "url": "{{baseUrl}}/fhir/Patient?birthdate=1980" },
+      "event": [{ "listen": "test", "script": { "exec": ["pm.test('OperationOutcome', () => { pm.response.to.have.status(400); pm.expect(pm.response.json().resourceType).to.eql('OperationOutcome'); });"] } }]
+    }
+  ]
+}

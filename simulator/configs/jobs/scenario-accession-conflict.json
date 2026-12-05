@@ -1,0 +1,13 @@
+{
+  "_note": "FICTIONAL negative-test scenario: correct patient NH10025 but the accession of ANOTHER patient's order (ACC-5002 belongs to NH10031).",
+  "orderNumber": "ORD-5002",
+  "accessionNumber": "ACC-5002",
+  "patientId": "NH10025",
+  "issuer": "IMAGEFLOW-DEMO",
+  "familyName": "Kumar",
+  "givenName": "Ravi",
+  "birthDate": "1981-03-14",
+  "sex": "M",
+  "modality": "CT",
+  "studyDescription": "CT Chest"
+}

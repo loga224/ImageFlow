@@ -1,0 +1,10 @@
+{
+    "startedAt":  "2026-12-03T11:17:26.6434435+05:30",
+    "steps":  {
+                  "1 Start local Orthanc":  {
+                                                "seconds":  0.039,
+                                                "exit":  1
+                                            }
+              },
+    "result":  "FAILED at step 1"
+}

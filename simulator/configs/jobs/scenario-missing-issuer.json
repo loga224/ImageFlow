@@ -1,0 +1,13 @@
+{
+  "_note": "FICTIONAL negative-test scenario: Issuer of Patient ID deliberately omitted (must NOT be auto-matched).",
+  "orderNumber": "ORD-5008",
+  "accessionNumber": "ACC-5008",
+  "patientId": "NH10090",
+  "issuer": "",
+  "familyName": "Bose",
+  "givenName": "Ritika",
+  "birthDate": "1995-02-11",
+  "sex": "F",
+  "modality": "CT",
+  "studyDescription": "CT Chest"
+}

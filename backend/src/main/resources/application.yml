@@ -1,0 +1,77 @@
+# ImageFlow backend configuration. Secrets come from environment variables (scripts load them from the local .env).
+server:
+  address: 127.0.0.1
+  port: 8080
+  tomcat:
+    threads:
+      max: 24
+      min-spare: 2
+  servlet:
+    session:
+      timeout: 30m
+      cookie:
+        name: IFSESSION
+        http-only: true
+        same-site: strict
+        # set IMAGEFLOW_COOKIE_SECURE=true whenever ImageFlow is served over HTTPS (default: local HTTP on 127.0.0.1)
+        secure: ${IMAGEFLOW_COOKIE_SECURE:false}
+      tracking-modes: cookie
+  max-http-request-header-size: 16KB
+  error:
+    include-stacktrace: never
+    include-message: never
+
+spring:
+  application:
+    name: imageflow
+  main:
+    banner-mode: off
+  datasource:
+    url: ${IMAGEFLOW_DB_URL:jdbc:postgresql://127.0.0.1:5433/imageflow}
+    username: imageflow_app
+    password: ${IMAGEFLOW_DB_PASSWORD:}
+    hikari:
+      maximum-pool-size: 6
+      minimum-idle: 1
+  flyway:
+    url: ${IMAGEFLOW_DB_URL:jdbc:postgresql://127.0.0.1:5433/imageflow}
+    user: imageflow_owner
+    password: ${POSTGRES_OWNER_PASSWORD:}
+  web:
+    resources:
+      static-locations: file:${imageflow.frontend-dir}/
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: never
+
+imageflow:
+  frontend-dir: ${IMAGEFLOW_FRONTEND_DIR:../frontend/dist}
+  public-base-url: ${IMAGEFLOW_PUBLIC_BASE_URL:http://127.0.0.1:8080}
+  simulator-api-key: ${IMAGEFLOW_SIMULATOR_API_KEY:}
+  orthanc:
+    url: ${ORTHANC_URL:http://127.0.0.1:8042}
+    username: ${ORTHANC_USER:imageflow-backend}
+    password: ${ORTHANC_PASSWORD:}
+  ingestion:
+    enabled: true
+    poll-millis: 5000
+    sweep-millis: 900000
+    grace-seconds: 600
+  demo:
+    seed: ${IMAGEFLOW_DEMO_SEED:false}
+    password: ${IMAGEFLOW_DEMO_PASSWORD:}
+
+logging:
+  level:
+    root: WARN
+    com.imageflow: INFO
+    org.springframework.boot.web.embedded.tomcat: INFO

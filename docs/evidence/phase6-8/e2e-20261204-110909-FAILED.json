@@ -1,0 +1,75 @@
+{
+  "startedAt": "2026-12-04T11:09:08.050082",
+  "steps": [
+    {
+      "step": "1 administrator signs in; PACS status UP",
+      "ok": true,
+      "seconds": 0.141,
+      "detail": {
+        "pacs": "UP",
+        "version": "1.13.1"
+      }
+    },
+    {
+      "step": "2 technician signs in",
+      "ok": true,
+      "seconds": 0.137,
+      "detail": "TECHNICIAN"
+    },
+    {
+      "step": "3 technician registers fictional patient",
+      "ok": true,
+      "seconds": 0.089,
+      "detail": {
+        "id": "54a4a1d2-12f3-4629-ab78-7f5e7f7c09fa",
+        "identifier": "NHFFAA9",
+        "issuer": "IMAGEFLOW-DEMO",
+        "familyName": "Kumar",
+        "givenName": "Ravi",
+        "birthDate": "1981-03-14",
+        "sex": "M",
+        "orderCount": 0,
+        "lastStudyAt": null,
+        "createdAt": "2026-12-04T05:39:08.392+00:00",
+        "version": 0
+      }
+    },
+    {
+      "step": "4-5 technician creates CT order; accession generated",
+      "ok": true,
+      "seconds": 0.038,
+      "detail": {
+        "id": "6b565c86-990a-4c1f-86db-3b240438f4ba",
+        "orderNumber": "ORD-5001",
+        "accessionNumber": "ACC-5001",
+        "modality": "CT",
+        "status": "SCHEDULED",
+        "examCode": "CT_CHEST",
+        "exam": "CT Chest",
+        "clinicalNote": null,
+        "createdAt": "2026-12-04T05:39:08.469+00:00",
+        "patientId": "54a4a1d2-12f3-4629-ab78-7f5e7f7c09fa",
+        "familyName": "Kumar",
+        "givenName": "Ravi",
+        "patientIdentifier": "NHFFAA9",
+        "issuer": "IMAGEFLOW-DEMO",
+        "requestingUserId": "f12cc4b2-53df-426c-9809-43209b447dbf",
+        "requester": "Dr. Arjun Shah",
+        "studyId": null
+      }
+    },
+    {
+      "step": "6 simulator prepares synthetic CT study",
+      "ok": true,
+      "seconds": 0.759,
+      "detail": "Prepared run: runs\\171a00de-c6fa-41ea-b5d7-f0055b759e6b\n  Manifest ID:        171a00de-c6fa-41ea-b5d7-f0055b759e6b\n  Study Instance UID: 2.25.332600680504421578407104118457943799143\n  Patient ID/issuer:  NHFFAA9 / IMAGEFLOW-DEMO   Accession: ACC-5001\n  Expected instances: 64 in 1 series\n"
+    },
+    {
+      "step": "7-8 simulator registers manifest and sends real C-STORE",
+      "ok": false,
+      "error": "simulator send exit 1: Manifest announced to ImageFlow (HTTP 201)\nImageFlow simulator \u00b7 non-clinical \u00b7 fictional/synthetic data only\nSending run 171a00de-c6fa-41ea-b5d7-f0055b759e6b (64 instance(s)) to IMAGEFLOW_PACS@127.0.0.1:4242 as IFSIM_CT\n                   ~~~~~~~~^^^^^^^^^^\n  File \"D:\\Image Flow\\simulator\\src\\imageflow_sim\\cli.py\", line 145, in cmd_send\n    rep = send_run(run, d, targets, abort_after=args.abort_after, progress=None if args.quiet else print)\n  File \"D:\\Image Flow\\simulator\\src\\imageflow_sim\\network.py\", line 196, in send_run\n    contexts_map.setdefault(e[\"sopClassUid\"], set()).add(e[\"transferSyntaxUid\"])\n                                                         ~^^^^^^^^^^^^^^^^^^^^^\nKeyError: 'transferSyntaxUid'\n"
+    }
+  ],
+  "studyInstanceUid": "2.25.332600680504421578407104118457943799143",
+  "result": "FAILED"
+}

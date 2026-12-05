@@ -1,0 +1,32 @@
+{
+  "name": "imageflow-frontend",
+  "private": true,
+  "version": "1.0.0-rc1",
+  "type": "module",
+  "license": "MIT",
+  "description": "ImageFlow web application (React + TypeScript + Tailwind). Non-clinical portfolio software.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "lucide-react": "0.468.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "7.18.7"
+  },
+  "devDependencies": {
+    "@testing-library/react": "16.1.0",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@vitejs/plugin-react": "4.3.4",
+    "autoprefixer": "10.4.20",
+    "jsdom": "25.0.1",
+    "postcss": "8.5.34",
+    "tailwindcss": "3.4.17",
+    "typescript": "5.7.2",
+    "vite": "6.4.6",
+    "vitest": "5.1.2"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "_note": "FICTIONAL demo patient (ImageFlow non-clinical demo).",
+  "orderNumber": "ORD-5003",
+  "accessionNumber": "ACC-5003",
+  "patientId": "NH10044",
+  "issuer": "IMAGEFLOW-DEMO",
+  "familyName": "Fernandes",
+  "givenName": "Anita",
+  "birthDate": "1967-11-02",
+  "sex": "F",
+  "modality": "DX",
+  "studyDescription": "DX Chest",
+  "requestedProcedure": "DX Chest PA"
+}

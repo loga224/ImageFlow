@@ -1,0 +1,14 @@
+{
+  "_note": "FICTIONAL demo patient (ImageFlow non-clinical demo).",
+  "orderNumber": "ORD-5002",
+  "accessionNumber": "ACC-5002",
+  "patientId": "NH10031",
+  "issuer": "IMAGEFLOW-DEMO",
+  "familyName": "Sharma",
+  "givenName": "Priya",
+  "birthDate": "1990-07-22",
+  "sex": "F",
+  "modality": "MR",
+  "studyDescription": "MR Brain",
+  "requestedProcedure": "MR Brain"
+}

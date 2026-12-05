@@ -1,0 +1,16 @@
+{
+    "note":  "RESIDUAL (not fixed): GHSA-549f-4rpc-3rw9 (spring-web, XSS via EscapedErrors), GHSA-j9f9-w8pj-32f8 (spring-webmvc, SSE fragment rendering), GHSA-pc63-qcmh-9cmg (spring-webmvc, XsltView). Spring Framework 6.2.0-6.2.19 is affected (OSV last_affected=6.2.19); open-source fixes exist only in 7.0.9+ (Spring Boot 4 migration). Exposure assessed as not reachable: ImageFlow renders no server-side views (no EscapedErrors/BindStatus, no JSP/Thymeleaf/XsltView/ModelAndView) and uses no Server-Sent Events (code search: 0 occurrences).",
+    "scannedAt":  "2026-12-05T12:01:22.6248635+05:30",
+    "runtimeDependencies":  88,
+    "source":  "OSV.dev querybatch (Maven ecosystem)",
+    "flagged":  [
+                    {
+                        "dep":  "org.springframework:spring-web:6.2.19",
+                        "ids":  "GHSA-549f-4rpc-3rw9"
+                    },
+                    {
+                        "dep":  "org.springframework:spring-webmvc:6.2.19",
+                        "ids":  "GHSA-j9f9-w8pj-32f8, GHSA-pc63-qcmh-9cmg"
+                    }
+                ]
+}

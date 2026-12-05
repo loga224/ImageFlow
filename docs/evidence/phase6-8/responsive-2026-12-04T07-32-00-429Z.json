@@ -1,0 +1,56 @@
+{
+ "summary": {
+  "checked": 0,
+  "viewports": 20,
+  "failures": 0,
+  "viewer": {
+   "desktop": {
+    "distinctColours": 13,
+    "seconds": 1
+   },
+   "mobilePortrait": {
+    "distinctColours": 19,
+    "seconds": 1
+   },
+   "mobileLandscape": {
+    "distinctColours": 12,
+    "seconds": 1
+   }
+  },
+  "ids": {
+   "patient": "54a4a1d2-12f3-4629-ab78-7f5e7f7c09fa",
+   "study": "c440dc36-ea85732d-69938039-2631c924-f0c20a03",
+   "recon": "931db825-d380c7dd-7f908115-e17de8a1-972b8ddc",
+   "ct": "c440dc36-ea85732d-69938039-2631c924-f0c20a03"
+  },
+  "failureDetail": [],
+  "screenshots": [
+   "docs\\evidence\\phase6-8\\screenshots\\desktop-dashboard-technician.png",
+   "docs\\evidence\\phase6-8\\screenshots\\desktop-dashboard-admin.png",
+   "docs\\evidence\\phase6-8\\screenshots\\desktop-dashboard-radiologist.png",
+   "docs\\evidence\\phase6-8\\screenshots\\desktop-dashboard-referring.png",
+   "docs\\evidence\\phase6-8\\screenshots\\mobile-dashboard-technician.png",
+   "docs\\evidence\\phase6-8\\screenshots\\desktop-patients.png",
+   "docs\\evidence\\phase6-8\\screenshots\\mobile-patients.png",
+   "docs\\evidence\\phase6-8\\screenshots\\desktop-patient-profile.png",
+   "docs\\evidence\\phase6-8\\screenshots\\desktop-order-create.png",
+   "docs\\evidence\\phase6-8\\screenshots\\mobile-order-create.png",
+   "docs\\evidence\\phase6-8\\screenshots\\desktop-worklist-radiologist.png",
+   "docs\\evidence\\phase6-8\\screenshots\\mobile-worklist-radiologist.png",
+   "docs\\evidence\\phase6-8\\screenshots\\tablet-worklist-technician.png",
+   "docs\\evidence\\phase6-8\\screenshots\\desktop-reconciliation-detail.png",
+   "docs\\evidence\\phase6-8\\screenshots\\desktop-reconciliation-queue.png",
+   "docs\\evidence\\phase6-8\\screenshots\\mobile-reconciliation-detail.png",
+   "docs\\evidence\\phase6-8\\screenshots\\desktop-report.png",
+   "docs\\evidence\\phase6-8\\screenshots\\mobile-report.png",
+   "docs\\evidence\\phase6-8\\screenshots\\desktop-users.png",
+   "docs\\evidence\\phase6-8\\screenshots\\desktop-viewer-integrated.png",
+   "docs\\evidence\\phase6-8\\screenshots\\desktop-viewer-integrated-loaded.png",
+   "docs\\evidence\\phase6-8\\screenshots\\mobile-viewer-notice.png",
+   "docs\\evidence\\phase6-8\\screenshots\\mobile-viewer-loaded.png",
+   "docs\\evidence\\phase6-8\\screenshots\\mobile-landscape-viewer.png",
+   "docs\\evidence\\phase6-8\\screenshots\\mobile-landscape-viewer-loaded.png"
+  ]
+ },
+ "results": []
+}

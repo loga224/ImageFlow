@@ -1,0 +1,128 @@
+{
+ "startedAt": "2026-12-04T07:28:30.249Z",
+ "steps": [
+  {
+   "step": "1 technician signs in through the login form",
+   "ok": true,
+   "seconds": 2.249,
+   "detail": "Hello, Vikram"
+  },
+  {
+   "step": "2 wrong password is rejected with a message",
+   "ok": true,
+   "seconds": 0.627,
+   "detail": "Username or password is incorrect."
+  },
+  {
+   "step": "3 technician signs in again",
+   "ok": true,
+   "seconds": 1.644,
+   "detail": "Hello, Vikram"
+  },
+  {
+   "step": "4 technician registers a fictional patient via the form",
+   "ok": true,
+   "seconds": 1.648,
+   "detail": {
+    "title": "MENON, Asha",
+    "id": "e20c6ae6-cff4-4ae8-8387-db41bbf988f5"
+   }
+  },
+  {
+   "step": "5 technician creates a CT order from the patient profile",
+   "ok": true,
+   "seconds": 0.673,
+   "detail": {
+    "toast": "Order ORD-5005 createdAccession ACC-5005 · CT Chest",
+    "orderNumber": "ORD-5005",
+    "accession": "ACC-5005",
+    "id": "1c1e6d80-ccad-41e6-a20e-872c5dca3ec2",
+    "status": "SCHEDULED"
+   }
+  },
+  {
+   "step": "6 simulator sends the CT study by real C-STORE (job file from the order)",
+   "ok": true,
+   "seconds": 3.899,
+   "detail": [
+    "Note: C-STORE responses are the receiver's claims; completeness is verified against the PACS, not here.",
+    "Transmission result reported to ImageFlow (HTTP 200)"
+   ]
+  },
+  {
+   "step": "7 study appears, linked and verified complete (polled through the API the UI uses)",
+   "ok": true,
+   "seconds": 4.467,
+   "detail": {
+    "id": "c440dc36-ea85732d-69938039-2631c924-f0c20a03",
+    "seconds": 4.466,
+    "counts": "64/64"
+   }
+  },
+  {
+   "step": "8 technician sees the study detail: Linked + Verified complete, 64/64/64",
+   "ok": true,
+   "seconds": 0.71,
+   "detail": "64/64/64"
+  },
+  {
+   "step": "9 radiologist signs in; study is on the worklist",
+   "ok": true,
+   "seconds": 1.925,
+   "detail": "ACC-5005"
+  },
+  {
+   "step": "10 radiologist opens the integrated viewer; OHIF renders the CT via the gateway",
+   "ok": true,
+   "seconds": 4.067,
+   "detail": {
+    "distinctColours": 13
+   }
+  },
+  {
+   "step": "11 radiologist creates, writes and saves a draft report",
+   "ok": true,
+   "seconds": 1.202,
+   "detail": "Saved 4 Dec, 12:58"
+  },
+  {
+   "step": "12 radiologist finalizes the report (confirmation dialog); it becomes read-only",
+   "ok": true,
+   "seconds": 0.518,
+   "detail": "final"
+  },
+  {
+   "step": "13 requesting doctor signs in and reads the final report",
+   "ok": true,
+   "seconds": 1.984,
+   "detail": true
+  },
+  {
+   "step": "14 order shows REPORTED for the requesting doctor",
+   "ok": true,
+   "seconds": 0.649,
+   "detail": "Reported"
+  },
+  {
+   "step": "15 a different referring doctor cannot open the study (not found, no data shown)",
+   "ok": true,
+   "seconds": 1.933,
+   "detail": "Not found"
+  }
+ ],
+ "patient": "UIBEQNZ",
+ "order": {
+  "toast": "Order ORD-5005 createdAccession ACC-5005 · CT Chest",
+  "orderNumber": "ORD-5005",
+  "accession": "ACC-5005",
+  "id": "1c1e6d80-ccad-41e6-a20e-872c5dca3ec2",
+  "status": "SCHEDULED"
+ },
+ "study": {
+  "id": "c440dc36-ea85732d-69938039-2631c924-f0c20a03",
+  "seconds": 4.466,
+  "counts": "64/64"
+ },
+ "result": "SUCCESS",
+ "jsErrors": []
+}

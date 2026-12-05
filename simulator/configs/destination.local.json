@@ -1,0 +1,12 @@
+{
+  "host": "127.0.0.1",
+  "port": 4242,
+  "called_aet": "IMAGEFLOW_PACS",
+  "calling_aet": "IFSIM_CT",
+  "connection_timeout": 5,
+  "acse_timeout": 10,
+  "dimse_timeout": 30,
+  "network_timeout": 30,
+  "max_retries": 2,
+  "retry_backoff": 1
+}

@@ -1,0 +1,216 @@
+{
+  "startedAt": "2026-12-04T13:05:48.728210",
+  "steps": [
+    {
+      "step": "1 administrator signs in; PACS status UP",
+      "ok": true,
+      "seconds": 0.2,
+      "detail": {
+        "pacs": "UP",
+        "version": "1.13.1"
+      }
+    },
+    {
+      "step": "2 technician signs in",
+      "ok": true,
+      "seconds": 0.127,
+      "detail": "TECHNICIAN"
+    },
+    {
+      "step": "3 technician registers fictional patient",
+      "ok": true,
+      "seconds": 0.008,
+      "detail": {
+        "id": "f096f2d2-380d-46fc-a1e4-0bd02bd15cec",
+        "identifier": "NH21439",
+        "issuer": "IMAGEFLOW-DEMO",
+        "familyName": "Kumar",
+        "givenName": "Ravi",
+        "birthDate": "1981-03-14",
+        "sex": "M",
+        "orderCount": 0,
+        "lastStudyAt": null,
+        "createdAt": "2026-12-04T07:35:49.058+00:00",
+        "version": 0
+      }
+    },
+    {
+      "step": "4-5 technician creates DX order; accession generated",
+      "ok": true,
+      "seconds": 0.008,
+      "detail": {
+        "id": "7a1788d8-c1e8-454a-9e21-94b95b0aca52",
+        "orderNumber": "ORD-5008",
+        "accessionNumber": "ACC-5008",
+        "modality": "DX",
+        "status": "SCHEDULED",
+        "examCode": "DX_CHEST",
+        "exam": "DX Chest",
+        "clinicalNote": null,
+        "createdAt": "2026-12-04T07:35:49.070+00:00",
+        "patientId": "f096f2d2-380d-46fc-a1e4-0bd02bd15cec",
+        "familyName": "Kumar",
+        "givenName": "Ravi",
+        "patientIdentifier": "NH21439",
+        "issuer": "IMAGEFLOW-DEMO",
+        "requestingUserId": "f12cc4b2-53df-426c-9809-43209b447dbf",
+        "requester": "Dr. Arjun Shah",
+        "studyId": null
+      }
+    },
+    {
+      "step": "6 simulator prepares synthetic DX study",
+      "ok": true,
+      "seconds": 0.37,
+      "detail": "Prepared run: runs\\3736ea0a-52e8-45f0-82d9-8f44cb7b30ad\n  Manifest ID:        3736ea0a-52e8-45f0-82d9-8f44cb7b30ad\n  Study Instance UID: 2.25.223009629191574621558252846995788925813\n  Patient ID/issuer:  NH21439 / IMAGEFLOW-DEMO   Accession: ACC-5008\n  Expected instances: 1 in 1 series\n"
+    },
+    {
+      "step": "7-8 simulator registers manifest and sends real C-STORE",
+      "ok": true,
+      "seconds": 0.514,
+      "detail": [
+        "This session: attempted 1 \u00c2\u00b7 success 1 \u00c2\u00b7 warning 0 \u00c2\u00b7 failure 0 \u00c2\u00b7 not sent 0 \u00c2\u00b7 0.07 s",
+        "Run totals:   expected 1 \u00c2\u00b7 transmitted (success+warning) 1 \u00c2\u00b7 failure 0 \u00c2\u00b7 remaining 0",
+        "Note: C-STORE responses are the receiver's claims; completeness is verified against the PACS, not here.",
+        "Transmission result reported to ImageFlow (HTTP 200)"
+      ]
+    },
+    {
+      "step": "9-12 Orthanc stores; ImageFlow detects, matches identifiers, verifies all SOP UIDs",
+      "ok": true,
+      "seconds": 2.019,
+      "detail": {
+        "id": "6c6159a5-b453e688-4681b898-651e6ebe-6d593fa7",
+        "studyInstanceUid": "2.25.223009629191574621558252846995788925813",
+        "description": "DX Chest",
+        "modalities": "DX",
+        "accessionNumber": "ACC-5008",
+        "identityState": "MATCHED",
+        "identityReason": null,
+        "identityMethod": "AUTO",
+        "completenessState": "VERIFIED_COMPLETE",
+        "completenessReason": null,
+        "flags": "",
+        "collisionReason": null,
+        "available": true,
+        "expectedCount": 1,
+        "verifiedCount": 1,
+        "receivedCount": 1,
+        "firstReceivedAt": "2026-12-04T07:35:51.061+00:00",
+        "lastReceivedAt": "2026-12-04T07:35:51.061+00:00",
+        "dicomPatientId": "NH21439",
+        "dicomIssuer": "IMAGEFLOW-DEMO",
+        "dicomPatientName": "KUMAR^RAVI",
+        "patient": {
+          "id": "f096f2d2-380d-46fc-a1e4-0bd02bd15cec",
+          "familyName": "Kumar",
+          "givenName": "Ravi",
+          "identifier": "NH21439",
+          "issuer": "IMAGEFLOW-DEMO",
+          "birthDate": "1981-03-14",
+          "sex": "M"
+        },
+        "order": {
+          "id": "7a1788d8-c1e8-454a-9e21-94b95b0aca52",
+          "orderNumber": "ORD-5008",
+          "exam": "DX Chest",
+          "status": "IMAGES_AVAILABLE"
+        },
+        "reportId": null,
+        "reportStatus": null,
+        "canViewImages": true,
+        "canReport": false,
+        "canReconcile": false
+      }
+    },
+    {
+      "step": "13-14 study on radiology worklist; radiologist signs in",
+      "ok": true,
+      "seconds": 0.006,
+      "detail": 1
+    },
+    {
+      "step": "15 radiologist opens study (viewer launch audited)",
+      "ok": true,
+      "seconds": 0.005,
+      "detail": {
+        "viewerUrl": "/ohif/viewer?StudyInstanceUIDs=2.25.223009629191574621558252846995788925813",
+        "warning": null
+      }
+    },
+    {
+      "step": "16 OHIF data path: authorized QIDO/WADO metadata + pixel frame retrieved via gateway",
+      "ok": true,
+      "seconds": 0.06,
+      "detail": {
+        "metadataInstances": 1,
+        "frameBytes": 2097646,
+        "frameContentType": "multipart/related; type=\"application/octet-stream; transfer-"
+      }
+    },
+    {
+      "step": "17 radiologist drafts fictional report",
+      "ok": true,
+      "seconds": 0.006,
+      "detail": {
+        "id": "21bd8052-8f45-4dc7-93a4-0f7eaafb3afd",
+        "studyId": "6c6159a5-b453e688-4681b898-651e6ebe-6d593fa7",
+        "orderNumber": "ORD-5008",
+        "status": "DRAFT",
+        "findings": "",
+        "impression": "",
+        "authorId": "ca9ca05b-6aad-428d-a4dd-b8dbbb918791",
+        "authorName": "Dr. Meera Iyer",
+        "finalizedBy": null,
+        "finalizedAt": null,
+        "createdAt": "2026-12-04T07:35:52.209+00:00",
+        "updatedAt": "2026-12-04T07:35:52.209+00:00",
+        "version": 0,
+        "studyVerified": true,
+        "disclaimer": "Demonstration report - not a clinical diagnosis. Fictional data."
+      }
+    },
+    {
+      "step": "18 radiologist finalizes report",
+      "ok": true,
+      "seconds": 0.007,
+      "detail": "FINAL"
+    },
+    {
+      "step": "19-20 referring doctor views authorized study + final report",
+      "ok": true,
+      "seconds": 0.017,
+      "detail": [
+        "FINAL",
+        "/ohif/viewer?StudyInstanceUIDs=2.25.223009629191574621558252846995788925813"
+      ]
+    },
+    {
+      "step": "security: other referring doctor is denied (404)",
+      "ok": true,
+      "seconds": 0.346,
+      "detail": [
+        {
+          "type": "urn:imageflow:problem:not-found",
+          "title": "Not Found",
+          "status": 404,
+          "detail": "Study not found",
+          "instance": "/api/v1/studies/6c6159a5-b453e688-4681b898-651e6ebe-6d593fa7",
+          "code": "not-found"
+        },
+        404
+      ]
+    }
+  ],
+  "modality": "DX",
+  "studyInstanceUid": "2.25.223009629191574621558252846995788925813",
+  "verification": {
+    "identityState": "MATCHED",
+    "completenessState": "VERIFIED_COMPLETE",
+    "expectedCount": 1,
+    "verifiedCount": 1,
+    "receivedCount": 1,
+    "transmittedCount": 1
+  },
+  "result": "SUCCESS"
+}

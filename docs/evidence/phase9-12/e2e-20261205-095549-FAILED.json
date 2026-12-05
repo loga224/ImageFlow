@@ -1,0 +1,237 @@
+{
+  "startedAt": "2026-12-05T09:55:43.751460",
+  "steps": [
+    {
+      "step": "1 administrator signs in; PACS status UP",
+      "ok": true,
+      "seconds": 0.181,
+      "detail": {
+        "pacs": "UP",
+        "version": "1.13.1"
+      }
+    },
+    {
+      "step": "2 technician signs in",
+      "ok": true,
+      "seconds": 0.098,
+      "detail": "TECHNICIAN"
+    },
+    {
+      "step": "3 technician registers fictional patient",
+      "ok": true,
+      "seconds": 0.031,
+      "detail": {
+        "id": "e17c9298-7cd3-4d4c-8dda-d48e8b36e708",
+        "identifier": "NHD29AF",
+        "issuer": "IMAGEFLOW-DEMO",
+        "familyName": "Kumar",
+        "givenName": "Ravi",
+        "birthDate": "1981-03-14",
+        "sex": "M",
+        "orderCount": 0,
+        "lastStudyAt": null,
+        "createdAt": "2026-12-05T04:25:44.052+00:00",
+        "version": 0
+      }
+    },
+    {
+      "step": "4-5 technician creates CT order; accession generated",
+      "ok": true,
+      "seconds": 0.006,
+      "detail": {
+        "id": "9ae09a5f-d2ba-48de-a94e-99e2d23ecf79",
+        "orderNumber": "ORD-5009",
+        "accessionNumber": "ACC-5009",
+        "modality": "CT",
+        "status": "SCHEDULED",
+        "examCode": "CT_CHEST",
+        "exam": "CT Chest",
+        "clinicalNote": null,
+        "createdAt": "2026-12-05T04:25:44.084+00:00",
+        "patientId": "e17c9298-7cd3-4d4c-8dda-d48e8b36e708",
+        "familyName": "Kumar",
+        "givenName": "Ravi",
+        "patientIdentifier": "NHD29AF",
+        "issuer": "IMAGEFLOW-DEMO",
+        "requestingUserId": "3f0e6cc9-a705-4642-abaa-47e86e97a905",
+        "requester": "Dr. Arjun Shah",
+        "studyId": null
+      }
+    },
+    {
+      "step": "6 simulator prepares synthetic CT study",
+      "ok": true,
+      "seconds": 0.801,
+      "detail": "Prepared run: runs\\ab9599ad-18e4-4ab5-8a49-6c82eb72d9c4\n  Manifest ID:        ab9599ad-18e4-4ab5-8a49-6c82eb72d9c4\n  Study Instance UID: 2.25.28300547896880973656063335699343587507\n  Patient ID/issuer:  NHD29AF / IMAGEFLOW-DEMO   Accession: ACC-5009\n  Expected instances: 64 in 1 series\n"
+    },
+    {
+      "step": "7-8 simulator registers manifest and sends real C-STORE",
+      "ok": true,
+      "seconds": 2.0,
+      "detail": [
+        "This session: attempted 64 \u00c2\u00b7 success 64 \u00c2\u00b7 warning 0 \u00c2\u00b7 failure 0 \u00c2\u00b7 not sent 0 \u00c2\u00b7 1.66 s",
+        "Run totals:   expected 64 \u00c2\u00b7 transmitted (success+warning) 64 \u00c2\u00b7 failure 0 \u00c2\u00b7 remaining 0",
+        "Note: C-STORE responses are the receiver's claims; completeness is verified against the PACS, not here.",
+        "Transmission result reported to ImageFlow (HTTP 200)"
+      ]
+    },
+    {
+      "step": "9-12 Orthanc stores; ImageFlow detects, matches identifiers, verifies all SOP UIDs",
+      "ok": true,
+      "seconds": 2.079,
+      "detail": {
+        "id": "4efae63c-b332e1b0-50ca04f0-a7ecdb3a-650bd59e",
+        "studyInstanceUid": "2.25.28300547896880973656063335699343587507",
+        "description": "CT Chest",
+        "modalities": "CT",
+        "accessionNumber": "ACC-5009",
+        "identityState": "MATCHED",
+        "identityReason": null,
+        "identityMethod": "AUTO",
+        "completenessState": "VERIFIED_COMPLETE",
+        "completenessReason": null,
+        "flags": "",
+        "collisionReason": null,
+        "available": true,
+        "expectedCount": 64,
+        "verifiedCount": 64,
+        "receivedCount": 64,
+        "firstReceivedAt": "2026-12-05T04:25:47.402+00:00",
+        "lastReceivedAt": "2026-12-05T04:25:47.794+00:00",
+        "dicomPatientId": "NHD29AF",
+        "dicomIssuer": "IMAGEFLOW-DEMO",
+        "dicomPatientName": "KUMAR^RAVI",
+        "patient": {
+          "id": "e17c9298-7cd3-4d4c-8dda-d48e8b36e708",
+          "familyName": "Kumar",
+          "givenName": "Ravi",
+          "identifier": "NHD29AF",
+          "issuer": "IMAGEFLOW-DEMO",
+          "birthDate": "1981-03-14",
+          "sex": "M"
+        },
+        "order": {
+          "id": "9ae09a5f-d2ba-48de-a94e-99e2d23ecf79",
+          "orderNumber": "ORD-5009",
+          "exam": "CT Chest",
+          "status": "IMAGES_AVAILABLE"
+        },
+        "reportId": null,
+        "reportStatus": null,
+        "canViewImages": true,
+        "canReport": false,
+        "canReconcile": false
+      }
+    },
+    {
+      "step": "13-14 study on radiology worklist; radiologist signs in",
+      "ok": true,
+      "seconds": 0.01,
+      "detail": 1
+    },
+    {
+      "step": "15 radiologist opens study (viewer launch audited)",
+      "ok": true,
+      "seconds": 0.004,
+      "detail": {
+        "viewerUrl": "/ohif/viewer?StudyInstanceUIDs=2.25.28300547896880973656063335699343587507",
+        "warning": null
+      }
+    },
+    {
+      "step": "16 OHIF data path: authorized QIDO/WADO metadata + pixel frame retrieved via gateway",
+      "ok": true,
+      "seconds": 0.109,
+      "detail": {
+        "metadataInstances": 64,
+        "frameBytes": 131565,
+        "frameContentType": "multipart/related; type=\"application/octet-stream; transfer-"
+      }
+    },
+    {
+      "step": "17 radiologist drafts fictional report",
+      "ok": true,
+      "seconds": 0.028,
+      "detail": {
+        "id": "c046c4ec-83f0-422b-ae1e-079742c38aa3",
+        "studyId": "4efae63c-b332e1b0-50ca04f0-a7ecdb3a-650bd59e",
+        "orderNumber": "ORD-5009",
+        "status": "DRAFT",
+        "findings": "",
+        "impression": "",
+        "authorId": "ec178a68-8441-4032-a649-708b419a743e",
+        "authorName": "Dr. Meera Iyer",
+        "finalizedBy": null,
+        "finalizedAt": null,
+        "createdAt": "2026-12-05T04:25:49.267+00:00",
+        "updatedAt": "2026-12-05T04:25:49.267+00:00",
+        "version": 0,
+        "studyVerified": true,
+        "disclaimer": "Demonstration report - not a clinical diagnosis. Fictional data."
+      }
+    },
+    {
+      "step": "18 radiologist finalizes report",
+      "ok": true,
+      "seconds": 0.031,
+      "detail": "FINAL"
+    },
+    {
+      "step": "19-20 referring doctor views authorized study + final report",
+      "ok": true,
+      "seconds": 0.031,
+      "detail": [
+        "FINAL",
+        "/ohif/viewer?StudyInstanceUIDs=2.25.28300547896880973656063335699343587507"
+      ]
+    },
+    {
+      "step": "security: other referring doctor is denied (404)",
+      "ok": true,
+      "seconds": 0.264,
+      "detail": [
+        {
+          "type": "urn:imageflow:problem:not-found",
+          "title": "Not Found",
+          "status": 404,
+          "detail": "Study not found",
+          "instance": "/api/v1/studies/4efae63c-b332e1b0-50ca04f0-a7ecdb3a-650bd59e",
+          "code": "not-found"
+        },
+        404
+      ]
+    },
+    {
+      "step": "21 FHIR Patient retrieved by the referring doctor",
+      "ok": true,
+      "seconds": 0.045,
+      "detail": {
+        "id": "e17c9298-7cd3-4d4c-8dda-d48e8b36e708",
+        "identifier": "NHD29AF",
+        "gender": "male",
+        "birthDate": "1981-03-14"
+      }
+    },
+    {
+      "step": "22 FHIR ImagingStudy matches the DICOM study (UIDs, counts, subject)",
+      "ok": false,
+      "error": ""
+    }
+  ],
+  "modality": "CT",
+  "studyInstanceUid": "2.25.28300547896880973656063335699343587507",
+  "verification": {
+    "identityState": "MATCHED",
+    "completenessState": "VERIFIED_COMPLETE",
+    "expectedCount": 64,
+    "verifiedCount": 64,
+    "receivedCount": 64,
+    "transmittedCount": 64
+  },
+  "fhirTimingsMs": {
+    "Patient/read": 33.8,
+    "Patient/search": 11.5,
+    "ImagingStudy/read": 10.4
+  },
+  "result": "FAILED"
+}

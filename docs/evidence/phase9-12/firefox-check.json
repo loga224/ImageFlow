@@ -1,0 +1,690 @@
+{
+ "summary": {
+  "engine": "Gecko (Firefox) via WebDriver BiDi, headless",
+  "firefoxVersion": "162.0",
+  "checked": 75,
+  "failures": 0,
+  "failureDetail": [],
+  "viewerRendered": true,
+  "viewer": {
+   "distinctColours": 13
+  }
+ },
+ "results": [
+  {
+   "user": "tech",
+   "route": "/dashboard",
+   "viewport": "320x640",
+   "login": 200,
+   "overflow": false,
+   "title": "Hello, Vikram",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/patients",
+   "viewport": "320x640",
+   "login": 200,
+   "overflow": false,
+   "title": "Patients",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/patients/:id",
+   "viewport": "320x640",
+   "login": 200,
+   "overflow": false,
+   "title": "DAS, Neha",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/orders",
+   "viewport": "320x640",
+   "login": 200,
+   "overflow": false,
+   "title": "Imaging orders",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/worklist",
+   "viewport": "320x640",
+   "login": 200,
+   "overflow": false,
+   "title": "Studies",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/reconciliation",
+   "viewport": "320x640",
+   "login": 200,
+   "overflow": false,
+   "title": "Reconciliation",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/interop",
+   "viewport": "320x640",
+   "login": 200,
+   "overflow": false,
+   "title": "Interoperability",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/dashboard",
+   "viewport": "390x844",
+   "login": 200,
+   "overflow": false,
+   "title": "Hello, Vikram",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/patients",
+   "viewport": "390x844",
+   "login": 200,
+   "overflow": false,
+   "title": "Patients",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/patients/:id",
+   "viewport": "390x844",
+   "login": 200,
+   "overflow": false,
+   "title": "DAS, Neha",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/orders",
+   "viewport": "390x844",
+   "login": 200,
+   "overflow": false,
+   "title": "Imaging orders",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/worklist",
+   "viewport": "390x844",
+   "login": 200,
+   "overflow": false,
+   "title": "Studies",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/reconciliation",
+   "viewport": "390x844",
+   "login": 200,
+   "overflow": false,
+   "title": "Reconciliation",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/interop",
+   "viewport": "390x844",
+   "login": 200,
+   "overflow": false,
+   "title": "Interoperability",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/dashboard",
+   "viewport": "768x1024",
+   "login": 200,
+   "overflow": false,
+   "title": "Hello, Vikram",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/patients",
+   "viewport": "768x1024",
+   "login": 200,
+   "overflow": false,
+   "title": "Patients",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/patients/:id",
+   "viewport": "768x1024",
+   "login": 200,
+   "overflow": false,
+   "title": "DAS, Neha",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/orders",
+   "viewport": "768x1024",
+   "login": 200,
+   "overflow": false,
+   "title": "Imaging orders",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/worklist",
+   "viewport": "768x1024",
+   "login": 200,
+   "overflow": false,
+   "title": "Studies",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/reconciliation",
+   "viewport": "768x1024",
+   "login": 200,
+   "overflow": false,
+   "title": "Reconciliation",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/interop",
+   "viewport": "768x1024",
+   "login": 200,
+   "overflow": false,
+   "title": "Interoperability",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/dashboard",
+   "viewport": "1280x800",
+   "login": 200,
+   "overflow": false,
+   "title": "Hello, Vikram",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/patients",
+   "viewport": "1280x800",
+   "login": 200,
+   "overflow": false,
+   "title": "Patients",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/patients/:id",
+   "viewport": "1280x800",
+   "login": 200,
+   "overflow": false,
+   "title": "DAS, Neha",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/orders",
+   "viewport": "1280x800",
+   "login": 200,
+   "overflow": false,
+   "title": "Imaging orders",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/worklist",
+   "viewport": "1280x800",
+   "login": 200,
+   "overflow": false,
+   "title": "Studies",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/reconciliation",
+   "viewport": "1280x800",
+   "login": 200,
+   "overflow": false,
+   "title": "Reconciliation",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/interop",
+   "viewport": "1280x800",
+   "login": 200,
+   "overflow": false,
+   "title": "Interoperability",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/dashboard",
+   "viewport": "1920x1080",
+   "login": 200,
+   "overflow": false,
+   "title": "Hello, Vikram",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/patients",
+   "viewport": "1920x1080",
+   "login": 200,
+   "overflow": false,
+   "title": "Patients",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/patients/:id",
+   "viewport": "1920x1080",
+   "login": 200,
+   "overflow": false,
+   "title": "DAS, Neha",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/orders",
+   "viewport": "1920x1080",
+   "login": 200,
+   "overflow": false,
+   "title": "Imaging orders",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/worklist",
+   "viewport": "1920x1080",
+   "login": 200,
+   "overflow": false,
+   "title": "Studies",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/reconciliation",
+   "viewport": "1920x1080",
+   "login": 200,
+   "overflow": false,
+   "title": "Reconciliation",
+   "errorState": false
+  },
+  {
+   "user": "tech",
+   "route": "/interop",
+   "viewport": "1920x1080",
+   "login": 200,
+   "overflow": false,
+   "title": "Interoperability",
+   "errorState": false
+  },
+  {
+   "user": "rad",
+   "route": "/dashboard",
+   "viewport": "320x640",
+   "login": 200,
+   "overflow": false,
+   "title": "Hello, Meera",
+   "errorState": false
+  },
+  {
+   "user": "rad",
+   "route": "/worklist",
+   "viewport": "320x640",
+   "login": 200,
+   "overflow": false,
+   "title": "Radiology worklist",
+   "errorState": false
+  },
+  {
+   "user": "rad",
+   "route": "/reports/:idb774e3c3",
+   "viewport": "320x640",
+   "login": 200,
+   "overflow": false,
+   "title": "CT Chest",
+   "errorState": false
+  },
+  {
+   "user": "rad",
+   "route": "/dashboard",
+   "viewport": "390x844",
+   "login": 200,
+   "overflow": false,
+   "title": "Hello, Meera",
+   "errorState": false
+  },
+  {
+   "user": "rad",
+   "route": "/worklist",
+   "viewport": "390x844",
+   "login": 200,
+   "overflow": false,
+   "title": "Radiology worklist",
+   "errorState": false
+  },
+  {
+   "user": "rad",
+   "route": "/reports/:idb774e3c3",
+   "viewport": "390x844",
+   "login": 200,
+   "overflow": false,
+   "title": "CT Chest",
+   "errorState": false
+  },
+  {
+   "user": "rad",
+   "route": "/dashboard",
+   "viewport": "768x1024",
+   "login": 200,
+   "overflow": false,
+   "title": "Hello, Meera",
+   "errorState": false
+  },
+  {
+   "user": "rad",
+   "route": "/worklist",
+   "viewport": "768x1024",
+   "login": 200,
+   "overflow": false,
+   "title": "Radiology worklist",
+   "errorState": false
+  },
+  {
+   "user": "rad",
+   "route": "/reports/:idb774e3c3",
+   "viewport": "768x1024",
+   "login": 200,
+   "overflow": false,
+   "title": "CT Chest",
+   "errorState": false
+  },
+  {
+   "user": "rad",
+   "route": "/dashboard",
+   "viewport": "1280x800",
+   "login": 200,
+   "overflow": false,
+   "title": "Hello, Meera",
+   "errorState": false
+  },
+  {
+   "user": "rad",
+   "route": "/worklist",
+   "viewport": "1280x800",
+   "login": 200,
+   "overflow": false,
+   "title": "Radiology worklist",
+   "errorState": false
+  },
+  {
+   "user": "rad",
+   "route": "/reports/:idb774e3c3",
+   "viewport": "1280x800",
+   "login": 200,
+   "overflow": false,
+   "title": "CT Chest",
+   "errorState": false
+  },
+  {
+   "user": "rad",
+   "route": "/dashboard",
+   "viewport": "1920x1080",
+   "login": 200,
+   "overflow": false,
+   "title": "Hello, Meera",
+   "errorState": false
+  },
+  {
+   "user": "rad",
+   "route": "/worklist",
+   "viewport": "1920x1080",
+   "login": 200,
+   "overflow": false,
+   "title": "Radiology worklist",
+   "errorState": false
+  },
+  {
+   "user": "rad",
+   "route": "/reports/:idb774e3c3",
+   "viewport": "1920x1080",
+   "login": 200,
+   "overflow": false,
+   "title": "CT Chest",
+   "errorState": false
+  },
+  {
+   "user": "refdoc",
+   "route": "/dashboard",
+   "viewport": "320x640",
+   "login": 200,
+   "overflow": false,
+   "title": "Hello, Arjun",
+   "errorState": false
+  },
+  {
+   "user": "refdoc",
+   "route": "/orders",
+   "viewport": "320x640",
+   "login": 200,
+   "overflow": false,
+   "title": "My orders",
+   "errorState": false
+  },
+  {
+   "user": "refdoc",
+   "route": "/dashboard",
+   "viewport": "390x844",
+   "login": 200,
+   "overflow": false,
+   "title": "Hello, Arjun",
+   "errorState": false
+  },
+  {
+   "user": "refdoc",
+   "route": "/orders",
+   "viewport": "390x844",
+   "login": 200,
+   "overflow": false,
+   "title": "My orders",
+   "errorState": false
+  },
+  {
+   "user": "refdoc",
+   "route": "/dashboard",
+   "viewport": "768x1024",
+   "login": 200,
+   "overflow": false,
+   "title": "Hello, Arjun",
+   "errorState": false
+  },
+  {
+   "user": "refdoc",
+   "route": "/orders",
+   "viewport": "768x1024",
+   "login": 200,
+   "overflow": false,
+   "title": "My orders",
+   "errorState": false
+  },
+  {
+   "user": "refdoc",
+   "route": "/dashboard",
+   "viewport": "1280x800",
+   "login": 200,
+   "overflow": false,
+   "title": "Hello, Arjun",
+   "errorState": false
+  },
+  {
+   "user": "refdoc",
+   "route": "/orders",
+   "viewport": "1280x800",
+   "login": 200,
+   "overflow": false,
+   "title": "My orders",
+   "errorState": false
+  },
+  {
+   "user": "refdoc",
+   "route": "/dashboard",
+   "viewport": "1920x1080",
+   "login": 200,
+   "overflow": false,
+   "title": "Hello, Arjun",
+   "errorState": false
+  },
+  {
+   "user": "refdoc",
+   "route": "/orders",
+   "viewport": "1920x1080",
+   "login": 200,
+   "overflow": false,
+   "title": "My orders",
+   "errorState": false
+  },
+  {
+   "user": "admin",
+   "route": "/users",
+   "viewport": "320x640",
+   "login": 200,
+   "overflow": false,
+   "title": "Users",
+   "errorState": false
+  },
+  {
+   "user": "admin",
+   "route": "/audit",
+   "viewport": "320x640",
+   "login": 200,
+   "overflow": false,
+   "title": "Audit log",
+   "errorState": false
+  },
+  {
+   "user": "admin",
+   "route": "/settings",
+   "viewport": "320x640",
+   "login": 200,
+   "overflow": false,
+   "title": "Settings",
+   "errorState": false
+  },
+  {
+   "user": "admin",
+   "route": "/users",
+   "viewport": "390x844",
+   "login": 200,
+   "overflow": false,
+   "title": "Users",
+   "errorState": false
+  },
+  {
+   "user": "admin",
+   "route": "/audit",
+   "viewport": "390x844",
+   "login": 200,
+   "overflow": false,
+   "title": "Audit log",
+   "errorState": false
+  },
+  {
+   "user": "admin",
+   "route": "/settings",
+   "viewport": "390x844",
+   "login": 200,
+   "overflow": false,
+   "title": "Settings",
+   "errorState": false
+  },
+  {
+   "user": "admin",
+   "route": "/users",
+   "viewport": "768x1024",
+   "login": 200,
+   "overflow": false,
+   "title": "Users",
+   "errorState": false
+  },
+  {
+   "user": "admin",
+   "route": "/audit",
+   "viewport": "768x1024",
+   "login": 200,
+   "overflow": false,
+   "title": "Audit log",
+   "errorState": false
+  },
+  {
+   "user": "admin",
+   "route": "/settings",
+   "viewport": "768x1024",
+   "login": 200,
+   "overflow": false,
+   "title": "Settings",
+   "errorState": false
+  },
+  {
+   "user": "admin",
+   "route": "/users",
+   "viewport": "1280x800",
+   "login": 200,
+   "overflow": false,
+   "title": "Users",
+   "errorState": false
+  },
+  {
+   "user": "admin",
+   "route": "/audit",
+   "viewport": "1280x800",
+   "login": 200,
+   "overflow": false,
+   "title": "Audit log",
+   "errorState": false
+  },
+  {
+   "user": "admin",
+   "route": "/settings",
+   "viewport": "1280x800",
+   "login": 200,
+   "overflow": false,
+   "title": "Settings",
+   "errorState": false
+  },
+  {
+   "user": "admin",
+   "route": "/users",
+   "viewport": "1920x1080",
+   "login": 200,
+   "overflow": false,
+   "title": "Users",
+   "errorState": false
+  },
+  {
+   "user": "admin",
+   "route": "/audit",
+   "viewport": "1920x1080",
+   "login": 200,
+   "overflow": false,
+   "title": "Audit log",
+   "errorState": false
+  },
+  {
+   "user": "admin",
+   "route": "/settings",
+   "viewport": "1920x1080",
+   "login": 200,
+   "overflow": false,
+   "title": "Settings",
+   "errorState": false
+  }
+ ]
+}

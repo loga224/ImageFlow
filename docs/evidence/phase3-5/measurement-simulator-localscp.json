@@ -1,0 +1,17 @@
+﻿{
+    "date":  "2026-12-03T14:07:52.7767563+05:30",
+    "machine":  "i3-12100 4C/8T, 7.7 GB RAM, Windows 11 build 26300",
+    "dataset":  "SYN-CT-01 synthetic, 64 instances, prepared size 8.1 MB",
+    "freeRamBeforeMB":  727,
+    "minFreeRamDuringSendMB":  709,
+    "prepareSeconds":  0.82,
+    "preparePeakWorkingSetMB":  56.3,
+    "sendWallSeconds":  1.06,
+    "sendCpuSeconds":  0.52,
+    "sendPeakWorkingSetMB":  56.9,
+    "testScpStartWorkingSetMB":  54.8,
+    "testScpPeakWorkingSetMB":  55.4,
+    "testScpCpuSeconds":  0.12,
+    "simulatorReport":  "Association established in 34 ms | This session: attempted 64 Â· success 64 Â· warning 0 Â· failure 0 Â· not sent 0 Â· 0.63 s | Run totals:   expected 64 Â· transmitted (success+warning) 64 Â· failure 0 Â· remaining 0"
+}
+

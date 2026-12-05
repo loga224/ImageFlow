@@ -1,0 +1,15 @@
+{
+  "_note": "FICTIONAL demo patient (ImageFlow non-clinical demo). Format matches GET /api/v1/orders/{id}/simulator-job.",
+  "orderNumber": "ORD-5001",
+  "accessionNumber": "ACC-5001",
+  "patientId": "NH10025",
+  "issuer": "IMAGEFLOW-DEMO",
+  "familyName": "Kumar",
+  "givenName": "Ravi",
+  "birthDate": "1981-03-14",
+  "sex": "M",
+  "modality": "CT",
+  "studyDescription": "CT Chest",
+  "requestedProcedure": "CT Chest",
+  "referringPhysician": "Arjun Shah"
+}

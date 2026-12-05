@@ -1,0 +1,2968 @@
+[
+ {
+  "width": 320,
+  "viewport": {
+   "innerWidth": 320,
+   "innerHeight": 900,
+   "dpr": 1
+  },
+  "results": [
+   {
+    "route": "login",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients?sheet=register",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patient/p1",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?view=all",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?sheet=order",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s3",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s4",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s5",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s2",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "users",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "audit",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "system",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "settings",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "viewer/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   }
+  ]
+ },
+ {
+  "width": 360,
+  "viewport": {
+   "innerWidth": 360,
+   "innerHeight": 900,
+   "dpr": 1
+  },
+  "results": [
+   {
+    "route": "login",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients?sheet=register",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patient/p1",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?view=all",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?sheet=order",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s3",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s4",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s5",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s2",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "users",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "audit",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "system",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "settings",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "viewer/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   }
+  ]
+ },
+ {
+  "width": 375,
+  "viewport": {
+   "innerWidth": 375,
+   "innerHeight": 900,
+   "dpr": 1
+  },
+  "results": [
+   {
+    "route": "login",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients?sheet=register",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patient/p1",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?view=all",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?sheet=order",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s3",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s4",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s5",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s2",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "users",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "audit",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "system",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "settings",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "viewer/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   }
+  ]
+ },
+ {
+  "width": 390,
+  "viewport": {
+   "innerWidth": 390,
+   "innerHeight": 900,
+   "dpr": 1
+  },
+  "results": [
+   {
+    "route": "login",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients?sheet=register",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patient/p1",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?view=all",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?sheet=order",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s3",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s4",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s5",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s2",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "users",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "audit",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "system",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "settings",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "viewer/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   }
+  ]
+ },
+ {
+  "width": 414,
+  "viewport": {
+   "innerWidth": 414,
+   "innerHeight": 900,
+   "dpr": 1
+  },
+  "results": [
+   {
+    "route": "login",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients?sheet=register",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patient/p1",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?view=all",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?sheet=order",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s3",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s4",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s5",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s2",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "users",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "audit",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "system",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "settings",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "viewer/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   }
+  ]
+ },
+ {
+  "width": 768,
+  "viewport": {
+   "innerWidth": 768,
+   "innerHeight": 900,
+   "dpr": 1
+  },
+  "results": [
+   {
+    "route": "login",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients?sheet=register",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patient/p1",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?view=all",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?sheet=order",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s3",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s4",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s5",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s2",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "users",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "audit",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "system",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "settings",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "viewer/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   }
+  ]
+ },
+ {
+  "width": 820,
+  "viewport": {
+   "innerWidth": 820,
+   "innerHeight": 900,
+   "dpr": 1
+  },
+  "results": [
+   {
+    "route": "login",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients?sheet=register",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patient/p1",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?view=all",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?sheet=order",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s3",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s4",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s5",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s2",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "users",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "audit",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "system",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "settings",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "viewer/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   }
+  ]
+ },
+ {
+  "width": 1024,
+  "viewport": {
+   "innerWidth": 1024,
+   "innerHeight": 900,
+   "dpr": 1
+  },
+  "results": [
+   {
+    "route": "login",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients?sheet=register",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patient/p1",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?view=all",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?sheet=order",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s3",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s4",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s5",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s2",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "users",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "audit",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "system",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "settings",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "viewer/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   }
+  ]
+ },
+ {
+  "width": 1280,
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 900,
+   "dpr": 1
+  },
+  "results": [
+   {
+    "route": "login",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients?sheet=register",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patient/p1",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?view=all",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?sheet=order",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s3",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s4",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s5",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s2",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "users",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "audit",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "system",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "settings",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "viewer/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   }
+  ]
+ },
+ {
+  "width": 1366,
+  "viewport": {
+   "innerWidth": 1366,
+   "innerHeight": 900,
+   "dpr": 1
+  },
+  "results": [
+   {
+    "route": "login",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients?sheet=register",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patient/p1",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?view=all",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?sheet=order",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s3",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s4",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s5",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s2",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "users",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "audit",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "system",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "settings",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "viewer/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   }
+  ]
+ },
+ {
+  "width": 1440,
+  "viewport": {
+   "innerWidth": 1440,
+   "innerHeight": 900,
+   "dpr": 1
+  },
+  "results": [
+   {
+    "route": "login",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients?sheet=register",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patient/p1",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?view=all",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?sheet=order",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s3",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s4",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s5",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s2",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "users",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "audit",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "system",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "settings",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "viewer/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   }
+  ]
+ },
+ {
+  "width": 1920,
+  "viewport": {
+   "innerWidth": 1920,
+   "innerHeight": 900,
+   "dpr": 1
+  },
+  "results": [
+   {
+    "route": "login",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients?sheet=register",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patient/p1",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?view=all",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?sheet=order",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s3",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s4",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s5",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s2",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "users",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "audit",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "system",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "settings",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "viewer/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   }
+  ]
+ },
+ {
+  "width": 2560,
+  "viewport": {
+   "innerWidth": 2560,
+   "innerHeight": 900,
+   "dpr": 1
+  },
+  "results": [
+   {
+    "route": "login",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients?sheet=register",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patient/p1",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?view=all",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?sheet=order",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s3",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s4",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s5",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s2",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "users",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "audit",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "system",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "settings",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "viewer/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   }
+  ]
+ },
+ {
+  "width": 667,
+  "height": 375,
+  "landscape": true,
+  "viewport": {
+   "innerWidth": 667,
+   "innerHeight": 375,
+   "dpr": 1
+  },
+  "results": [
+   {
+    "route": "login",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients?sheet=register",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patient/p1",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?view=all",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?sheet=order",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s3",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s4",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s5",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s2",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "users",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "audit",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "system",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "settings",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "viewer/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   }
+  ]
+ },
+ {
+  "width": 844,
+  "height": 390,
+  "landscape": true,
+  "viewport": {
+   "innerWidth": 844,
+   "innerHeight": 390,
+   "dpr": 1
+  },
+  "results": [
+   {
+    "route": "login",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients?sheet=register",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patient/p1",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?view=all",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?sheet=order",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s3",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s4",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s5",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s2",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "users",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "audit",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "system",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "settings",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "viewer/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   }
+  ]
+ },
+ {
+  "width": 1024,
+  "height": 768,
+  "landscape": true,
+  "viewport": {
+   "innerWidth": 1024,
+   "innerHeight": 768,
+   "dpr": 1
+  },
+  "results": [
+   {
+    "route": "login",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "home",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patients?sheet=register",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "patient/p1",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?view=all",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "orders?sheet=order",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "worklist",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "study/s3",
+    "role": "TECHNICIAN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s4",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "reconciliation/s5",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "report/s2",
+    "role": "REFERRING_DOCTOR",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "users",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "audit",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "system",
+    "role": "ADMIN",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "settings",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   },
+   {
+    "route": "viewer/s1",
+    "role": "RADIOLOGIST",
+    "pageOverflowPx": 0,
+    "offenders": [],
+    "clippedControls": 0
+   }
+  ]
+ }
+]

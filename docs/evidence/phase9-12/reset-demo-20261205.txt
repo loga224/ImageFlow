@@ -1,0 +1,68 @@
+==> Stopping ImageFlow
+Orthanc is not running (no PID file).
+ImageFlow PostgreSQL is not running.
+    OK  deleted D:\ImageFlowData\orthanc
+    OK  deleted D:\ImageFlowData\postgres
+    OK  deleted simulator\runs
+==> Free RAM before start: 724 MB
+==> Initialising ImageFlow PostgreSQL cluster in D:\ImageFlowData\postgres\data
+    OK  cluster initialised (owner: imageflow_owner, app role: imageflow_app, database: imageflow)
+    OK  ImageFlow PostgreSQL 16 running on 127.0.0.1:5433
+==> Starting Orthanc (D:\Image Flow\tools\orthanc\Orthanc.exe)
+    OK  Orthanc 1.13.1 up: AET IMAGEFLOW_PACS, DICOM port 4242, HTTP http://127.0.0.1:8042 (loopback, authenticated). PID 1644
+==> Starting ImageFlow backend (JVM -Xmx256m, SerialGC)
+    OK  ImageFlow running: http://127.0.0.1:8080  (PID 18964)
+==> Seeding fictional demonstration data (real simulator -> Orthanc -> ImageFlow)
+  NH10001 KUMAR, Ravi: ORD-5001 CT_CHEST -> final
+  NH10002 SHARMA, Priya: ORD-5002 MR_BRAIN -> ready
+  NH10003 MENON, Asha: ORD-5003 DX_CHEST -> final
+  NH10004 IYER, Arjun: ORD-5004 CT_CHEST -> scheduled
+  NH10005 DAS, Neha: ORD-5005 CT_CHEST -> reconcile
+[
+  {
+    "patient": "NH10001",
+    "order": "ORD-5001",
+    "accession": "ACC-5001",
+    "exam": "CT_CHEST",
+    "target": "final",
+    "study": "986dd9bf-5c903852-19480fab-6e7cc48e-6d6bf238",
+    "report": "FINAL"
+  },
+  {
+    "patient": "NH10002",
+    "order": "ORD-5002",
+    "accession": "ACC-5002",
+    "exam": "MR_BRAIN",
+    "target": "ready",
+    "study": "d8490289-556bb7d9-b47d468e-9af4310c-c80c2f26"
+  },
+  {
+    "patient": "NH10003",
+    "order": "ORD-5003",
+    "accession": "ACC-5003",
+    "exam": "DX_CHEST",
+    "target": "final",
+    "study": "dffed323-7c688e18-d49f9030-ea1ee8a7-f876df42",
+    "report": "FINAL"
+  },
+  {
+    "patient": "NH10004",
+    "order": "ORD-5004",
+    "accession": "ACC-5004",
+    "exam": "CT_CHEST",
+    "target": "scheduled"
+  },
+  {
+    "patient": "NH10005",
+    "order": "ORD-5005",
+    "accession": "ACC-5005",
+    "exam": "CT_CHEST",
+    "target": "reconcile",
+    "study": "eea6da1a-f27abc80-538e68d8-badc0a78-5449375f"
+  }
+]
+    OK  Demo environment reset. Open http://127.0.0.1:8080
+
+exit=0 seconds=2325
+
+[exited with code 0]

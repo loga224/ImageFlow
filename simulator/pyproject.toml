@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "imageflow-sim"
+version = "1.0.0rc1"
+description = "ImageFlow virtual modality simulator: prepares fictional DICOM studies and sends them with real C-STORE. Non-clinical."
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = ["pydicom==3.0.2", "pynetdicom==3.0.4"]
+
+[project.optional-dependencies]
+test = ["pytest==9.2.0"]
+
+[project.scripts]
+imageflow-sim = "imageflow_sim.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+  "localscp: real DICOM networking over loopback against an in-process pynetdicom test SCP (NOT Orthanc)",
+  "orthanc: real integration test against a running local Orthanc (skipped when Orthanc is unavailable)",
+]

@@ -1,0 +1,118 @@
+{
+    "startedAt":  "2026-12-04T09:32:49.2689910+05:30",
+    "steps":  {
+                  "1 Start local Orthanc":  {
+                                                "seconds":  0.031,
+                                                "exit":  0
+                                            },
+                  "2 Verify Orthanc health (authenticated, unauthenticated refused, DICOMweb loaded)":  {
+                                                                                                            "seconds":  0.086,
+                                                                                                            "exit":  0
+                                                                                                        },
+                  "3 Prepare fictional study + 4. step-1 manifest":  {
+                                                                         "seconds":  0.399,
+                                                                         "exit":  0
+                                                                     },
+                  "5 DICOM C-ECHO":  {
+                                         "seconds":  0.274,
+                                         "exit":  0
+                                     },
+                  "6-8 Associate, C-STORE all instances, record responses":  {
+                                                                                 "seconds":  0.503,
+                                                                                 "exit":  0
+                                                                             },
+                  "9-13 Detect study, retrieve metadata, verify identity and expected vs received SOP UIDs":  {
+                                                                                                                  "seconds":  1.516,
+                                                                                                                  "exit":  0
+                                                                                                              },
+                  "14 DICOMweb QIDO-RS / WADO-RS retrieval (server-side)":  {
+                                                                                "seconds":  1.261,
+                                                                                "exit":  0
+                                                                            }
+              },
+    "studyInstanceUid":  "2.25.158685044710067605705421347151700232231",
+    "run":  "simulator\\runs\\e40ad2d7-d72a-4c3c-a408-449bc71b65b0",
+    "simulatorResult":  {
+                            "expected":  20,
+                            "success":  20,
+                            "warning":  0,
+                            "failure":  0,
+                            "notSent":  0,
+                            "transmitted":  20
+                        },
+    "verification":  {
+                         "studyInstanceUid":  "2.25.158685044710067605705421347151700232231",
+                         "orthancStudyId":  "b60a49b2-28b53ee6-d610402e-f3dc7b2c-11d1315a",
+                         "identity":  {
+                                          "reason":  "null",
+                                          "state":  "MATCHED",
+                                          "dicomIssuer":  "IMAGEFLOW-DEMO",
+                                          "patientKey":  "p2",
+                                          "dicomAccession":  "ACC-5002",
+                                          "dicomPatientId":  "NH10031",
+                                          "orderNumber":  "ORD-5002"
+                                      },
+                         "completeness":  {
+                                              "reason":  "null",
+                                              "flags":  "",
+                                              "state":  "VERIFIED_COMPLETE"
+                                          },
+                         "receivedInstances":  20,
+                         "orthancInstancesNow":  20,
+                         "manifestId":  "e40ad2d7-d72a-4c3c-a408-449bc71b65b0",
+                         "expectedInstances":  20,
+                         "expectedSopUidsVerifiedInOrthanc":  20,
+                         "missingSopUids":  [
+
+                                            ],
+                         "unexpectedSopUids":  [
+
+                                               ],
+                         "simulatorReportedFailures":  0,
+                         "contentCheck":  {
+                                              "checked":  20,
+                                              "mismatched":  0,
+                                              "mismatchedSopUids":  [
+
+                                                                    ]
+                                          },
+                         "status":  "VERIFIED_COMPLETE",
+                         "verificationSeconds":  0.3527167
+                     },
+    "dicomweb":  {
+                     "qidoStudies":  {
+                                         "status":  200,
+                                         "contentType":  "application/dicom+json",
+                                         "matches":  1,
+                                         "ms":  44
+                                     },
+                     "qidoSeries":  {
+                                        "status":  200,
+                                        "contentType":  "application/dicom+json",
+                                        "matches":  1,
+                                        "ms":  2
+                                    },
+                     "qidoInstances":  {
+                                           "status":  200,
+                                           "contentType":  "application/dicom+json",
+                                           "matches":  20,
+                                           "ms":  20
+                                       },
+                     "wadoMetadata":  {
+                                          "bytes":  101784,
+                                          "contentType":  "application/dicom+json",
+                                          "ms":  18,
+                                          "instances":  20,
+                                          "status":  200
+                                      },
+                     "wadoInstance":  {
+                                          "bytes":  132952,
+                                          "contentType":  "multipart/related; type=\"application/dicom\"; boundary=cd2b9c47-7b73-4617-8a8b-5fa324092d02-c7e77ec9-7f06-4d5c-9d09-0e0c08edb",
+                                          "ms":  4,
+                                          "containsDicomPart10":  true,
+                                          "status":  200
+                                      },
+                     "ok":  true
+                 },
+    "result":  "SUCCESS"
+}

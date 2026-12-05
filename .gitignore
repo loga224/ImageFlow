@@ -1,0 +1,85 @@
+# ImageFlow — repository safety rules (approved by owner 2026-12-04; see docs/security/DATASET_SAFETY_POLICY.md §7)
+
+# --- Secrets / local configuration ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+secrets/
+
+# --- DICOM and imaging data (never commit, even synthetic) ---
+*.dcm
+*.DCM
+*.dicom
+*.ima
+DICOMDIR
+*.nii
+*.nii.gz
+sample-data/
+simulator/runs/
+runs/
+orthanc-storage/
+orthanc-db/
+
+# --- Downloaded executables / portable tools ---
+tools/
+*.exe
+*.msi
+
+# --- Python ---
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# --- Java / Maven ---
+target/
+*.class
+
+# --- Node / frontend ---
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+.vite/
+
+# --- Runtime state, logs, local databases ---
+var/
+logs/
+*.log
+*.jsonl
+*.mv.db
+*.trace.db
+*.db
+*.sqlite
+
+# --- Archives, dumps, temp ---
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.dump
+*.sql.gz
+backups/
+*.tmp
+*.swp
+
+# --- local ImageFlow data if IMAGEFLOW_DATA points inside the repo; process ids ---
+data/
+*.pid
+*.tsbuildinfo
+
+# --- IDE / OS / assistant tooling (not project code) ---
+.github/modernize/
+.claude/
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.iml
+.DS_Store
+Thumbs.db

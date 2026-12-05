@@ -1,0 +1,74 @@
+﻿[
+    {
+        "label":  "ct",
+        "viewport":  "1440x900",
+        "loginStatus":  200,
+        "rendered":  true,
+        "render":  {
+                       "canvases":  1,
+                       "distinctColours":  9,
+                       "w":  1115,
+                       "h":  842
+                   },
+        "renderSeconds":  3.376,
+        "gatewayRequests":  68,
+        "directOrthancRequests":  0,
+        "failedRequests":  [
+                               "403 http://127.0.0.1:8080/dicom-web/studies?00100020=NHE0B8D\u0026limit=101\u0026offset=0\u0026fuzzymatching=false\u0026includefield=00081030%2C"
+                           ],
+        "jsErrors":  [
+
+                     ],
+        "jsHeapUsedMB":  26,
+        "notice":  "ImageFlow demonstration · synthetic data · NOT for diagnostic use",
+        "screenshot":  "docs\\evidence\\phase6-8\\screenshots\\ohif-ct-1440x900.png"
+    },
+    {
+        "label":  "mr",
+        "viewport":  "1440x900",
+        "loginStatus":  200,
+        "rendered":  true,
+        "render":  {
+                       "canvases":  2,
+                       "distinctColours":  58,
+                       "w":  256,
+                       "h":  256
+                   },
+        "renderSeconds":  2.169,
+        "gatewayRequests":  24,
+        "directOrthancRequests":  0,
+        "failedRequests":  [
+                               "403 http://127.0.0.1:8080/dicom-web/studies?00100020=NHB0D00\u0026limit=101\u0026offset=0\u0026fuzzymatching=false\u0026includefield=00081030%2C"
+                           ],
+        "jsErrors":  [
+
+                     ],
+        "jsHeapUsedMB":  28,
+        "notice":  "ImageFlow demonstration · synthetic data · NOT for diagnostic use",
+        "screenshot":  "docs\\evidence\\phase6-8\\screenshots\\ohif-mr-1440x900.png"
+    },
+    {
+        "label":  "dx",
+        "viewport":  "1440x900",
+        "loginStatus":  200,
+        "rendered":  true,
+        "render":  {
+                       "canvases":  1,
+                       "distinctColours":  30,
+                       "w":  1115,
+                       "h":  842
+                   },
+        "renderSeconds":  3.293,
+        "gatewayRequests":  5,
+        "directOrthancRequests":  0,
+        "failedRequests":  [
+                               "403 http://127.0.0.1:8080/dicom-web/studies?00100020=NH21439\u0026limit=101\u0026offset=0\u0026fuzzymatching=false\u0026includefield=00081030%2C"
+                           ],
+        "jsErrors":  [
+
+                     ],
+        "jsHeapUsedMB":  28,
+        "notice":  "ImageFlow demonstration · synthetic data · NOT for diagnostic use",
+        "screenshot":  "docs\\evidence\\phase6-8\\screenshots\\ohif-dx-1440x900.png"
+    }
+]
