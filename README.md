@@ -13,7 +13,7 @@ matching, a secured OHIF viewer, radiology reporting and an HL7 FHIR R4 API, run
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776ab)
 ![DICOM](https://img.shields.io/badge/DICOM-C--STORE%20%7C%20DICOMweb-555)
 ![FHIR](https://img.shields.io/badge/HL7%20FHIR-R4%20read--only-e44d26)
-<!-- CI_BADGE -->
+[![CI](https://github.com/loga224/ImageFlow/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/loga224/ImageFlow/actions/workflows/ci.yml)
 
 </div>
 

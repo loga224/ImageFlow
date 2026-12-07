@@ -65,7 +65,7 @@ It runs as user-level processes on an 8 GB Windows laptop.
 | Viewer | CT, MR and DX render with 0 direct PACS requests; mouse and **emulated** touch interaction verified |
 | Runtime security | 32/32 checks |
 | Restart recovery | A study sent while the backend was down is ingested once after restart; data persists across a full restart |
-| GitHub Actions | <!-- CI_RESULT --> |
+| GitHub Actions (Linux, no PACS) | **Passed**: backend 94, frontend 15 + production build, simulator 73 (6 real-Orthanc tests skipped on CI by design; they pass locally against Orthanc) |
 
 **Performance:**
 - **Memory:** backend ≈ 285 MB, Orthanc ≈ 94 MB, PostgreSQL ≈ 59 MB; OHIF 26–31 MB JS heap per study.
