@@ -2,9 +2,46 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions follow Semantic Versioning once code exists.
 
+## [1.0.0] — 2026-12-07
+
+Phase 13: final verification, review, security audit and publication. Details: `docs/PHASE_13_FINAL_REPORT.md`,
+`docs/RELEASE_NOTES_v1.0.0.md`.
+
+### Fixed
+- **UI text corruption:** `frontend/src/ui.tsx` contained double-encoded characters, so the pager showed `Â·` and
+  "Matching…", "Loading…" and "Couldn’t load this" were garbled. The cause was a tooling re-encode during RC preparation.
+  Fixed, with a regression test (rendered text plus a mojibake scan of all frontend sources).
+
+### Added
+- `SpringAdvisoryGuardTest` (4 tests) proves the preconditions of CVE-2026-47884, CVE-2026-47890 and CVE-2026-59281
+  are absent:
+  - no XSLT views;
+  - no SSE or fragment handlers;
+  - only fixed view names;
+  - no references to the affected APIs in ImageFlow bytecode;
+  - validation errors never echo input.
+- `scripts/restart_recovery.py`, which `run-live-checks.ps1` now runs last:
+  - a backend crash while a study is sent, then checkpoint recovery;
+  - a full stack restart with a persistence check.
+- `stop-imageflow.ps1 -BackendOnly`.
+- README screenshots for tablet and the Interoperability page. Evidence is in `docs/evidence/phase13/`.
+
+### Changed
+- **Version:** 1.0.0 (backend, frontend, simulator, FHIR CapabilityStatement, UI badge).
+- **LICENSE:** © 2026 Loganathan R.
+- **Repository-local git identity:** Loganathan R. with the GitHub noreply address.
+- **README:** rewritten for publication, with architecture, PACS/viewer, reconciliation and security sections and
+  verified results.
+- **Removed dead code:**
+  - the unused per-session "authorized studies" cache in the DICOMweb gateway (authorization is evaluated on every
+    request);
+  - `FixtureRegistry` moved from production to test sources;
+  - the unused `integrations/fixtures/registry.demo.json`.
+- **Test harness:** decodes simulator output as UTF-8.
+
 ## [1.0.0-rc1] — 2026-12-05 (release candidate; not tagged, not published)
 
-Phases 9–12. Details: `docs/PHASE_9_TO_12_FINAL_REPORT.md`, `docs/RELEASE_NOTES_v1.0.0-rc1.md`.
+Phases 9–12. Details: `docs/PHASE_9_TO_12_FINAL_REPORT.md`, `docs/RELEASE_NOTES_v1.0.0.md`.
 
 ### Added
 - FHIR R4 read-only API at `/fhir` (`fhir/` package): `Patient`, `ImagingStudy` and `DiagnosticReport`; search,

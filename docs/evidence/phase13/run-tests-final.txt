@@ -1,0 +1,104 @@
+# scripts\run-tests.ps1 output, 2026-12-07 (local paths and account name redacted)
+==> Simulator tests (pytest: unit + local pynetdicom SCP + Orthanc-if-available)
+============================= test session starts =============================
+platform win32 -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0
+rootdir: <repo>\simulator
+configfile: pyproject.toml
+testpaths: tests
+collected 79 items
+
+tests\test_config_and_classification.py .........................        [ 31%]
+tests\test_dataset.py .............                                      [ 48%]
+tests\test_network_localscp.py .............                             [ 64%]
+tests\test_orthanc_integration.py ......                                 [ 72%]
+tests\test_prepare.py ......................                             [100%]
+
+============================== warnings summary ===============================
+tests/test_dataset.py::test_non_dicom_and_truncated_files_rejected
+  <repo>\simulator\.venv\Lib\site-packages\pydicom\valuerep.py:440: UserWarning: Invalid value for VR UI: '1.2.840.10008.5.1.'. Please see <https://dicom.nema.org/medical/dicom/current/output/html/part05.html#table_6.2-1> for allowed values for each VR.
+    warn_and_log(msg)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 79 passed, 1 warning in 21.53s ========================
+==> Backend tests (JUnit: unit + mock Orthanc)
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------< com.imageflow:imageflow-backend >-------------------
+[INFO] Building ImageFlow backend 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ imageflow-backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 3 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ imageflow-backend ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ imageflow-backend ---
+[INFO] skip non existing resourceDirectory <repo>\backend\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ imageflow-backend ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ imageflow-backend ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.imageflow.api.ApiIntegrationTest
+09:55:58.465 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.imageflow.api.ApiIntegrationTest]: ApiIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+09:55:58.584 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.imageflow.ImageFlowApplication for test class com.imageflow.api.ApiIntegrationTest
+2026-12-07T09:55:59.283+05:30  INFO 15660 --- [imageflow] [           main] com.imageflow.api.ApiIntegrationTest     : Starting ApiIntegrationTest using Java 21.0.12.1 with PID 15660 (started by <user> in <repo>\backend)
+2026-12-07T09:55:59.284+05:30  INFO 15660 --- [imageflow] [           main] com.imageflow.api.ApiIntegrationTest     : No active profile set, falling back to 1 default profile: "default"
+2026-12-07T09:56:06.778+05:30  INFO 15660 --- [imageflow] [           main] com.imageflow.api.ApiIntegrationTest     : Started ApiIntegrationTest in 7.818 seconds (process running for 9.172)
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 16.17 s -- in com.imageflow.api.ApiIntegrationTest
+[INFO] Running com.imageflow.api.FhirApiTest
+2026-12-07T09:56:18.841+05:30  WARN 15660 --- [imageflow] [           main] ca.uhn.fhir.parser.LenientErrorHandler   : Unknown element 'author' found while parsing
+2026-12-07T09:56:19.172+05:30  WARN 15660 --- [imageflow] [           main] ca.uhn.fhir.parser.LenientErrorHandler   : Unknown element 'author' found while parsing
+2026-12-07T09:56:19.211+05:30  WARN 15660 --- [imageflow] [           main] ca.uhn.fhir.parser.LenientErrorHandler   : Unknown element 'author' found while parsing
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 15.06 s -- in com.imageflow.api.FhirApiTest
+[INFO] Running com.imageflow.api.SecurityRegressionTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.223 s -- in com.imageflow.api.SecurityRegressionTest
+[INFO] Running com.imageflow.api.SpringAdvisoryGuardTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.050 s -- in com.imageflow.api.SpringAdvisoryGuardTest
+[INFO] Running com.imageflow.ingestion.ChangePollerTest
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 16.09 s -- in com.imageflow.ingestion.ChangePollerTest
+[INFO] Running com.imageflow.ingestion.CompletenessEvaluatorTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.imageflow.ingestion.CompletenessEvaluatorTest
+[INFO] Running com.imageflow.matching.IdentityMatcherTest
+[INFO] Tests run: 24, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.072 s -- in com.imageflow.matching.IdentityMatcherTest
+[INFO] Running com.imageflow.orthanc.OrthancClientTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.166 s -- in com.imageflow.orthanc.OrthancClientTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 94, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  59.545 s
+[INFO] Finished at: 2026-12-07T09:56:54+05:30
+[INFO] ------------------------------------------------------------------------
+==> Frontend tests (vitest) and type-checked production build
+
+ RUN  v5.1.2 D:/Image Flow/frontend
+
+
+ Test Files  3 passed (3)
+      Tests  15 passed (15)
+   Start at  09:56:56
+   Duration  2.09s (environment 65%, import 20%, tests 10%, transform 5%, worker 1%)
+
+vite v6.4.6 building for production...
+transforming...
+✓ 1601 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.58 kB │ gzip:  0.35 kB
+dist/assets/index-B8AjqrPh.css   33.34 kB │ gzip:  7.60 kB
+dist/assets/index-D4fbh-Be.js   305.12 kB │ gzip: 90.04 kB
+✓ built in 2.17s
+    OK  all test suites passed

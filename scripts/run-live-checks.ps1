@@ -1,7 +1,8 @@
 # Runs every check that needs the RUNNING stack (start it first with scripts\start-imageflow.ps1):
 #   API end-to-end CT/MR/DX (incl. FHIR) · browser UI end-to-end (Chrome) · responsive/keyboard/zoom matrix (Chrome)
 #   Firefox (Gecko, WebDriver BiDi) · OHIF render CT/MR/DX · mouse + emulated-touch viewer interaction · runtime security smoke
-# Evidence goes to docs\evidence\phase9-12. Browsers use throw-away profiles in %TEMP%. Creates additional fictional records.
+#   · restart recovery (backend crash + study sent while down + full stack restart; persistence)
+# Evidence goes to docs\evidence\phase13. Browsers use throw-away profiles in %TEMP%. Creates additional fictional records.
 param([string]$Chrome = 'C:\Program Files\Google\Chrome\Application\chrome.exe',
       [string]$Firefox = 'C:\Program Files (x86)\Mozilla Firefox\firefox.exe',
       [switch]$SkipResponsive)
@@ -9,7 +10,7 @@ param([string]$Chrome = 'C:\Program Files\Google\Chrome\Application\chrome.exe',
 $ErrorActionPreference = 'Continue'
 $cfg = Get-ImageFlowConfig
 Set-Location $Root
-$ev = Join-Path $Root 'docs\evidence\phase9-12'
+$ev = Join-Path $Root 'docs\evidence\phase13'
 $tmp = Join-Path $env:TEMP "imageflow-live-$(Get-Random)"; New-Item -ItemType Directory -Force $tmp | Out-Null
 $summary = [ordered]@{}
 function Run($name, [scriptblock]$b) {
@@ -34,6 +35,8 @@ Run 'OHIF render CT/MR/DX (Chrome)' {
 Run 'Viewer mouse interaction (scroll, W/L, zoom)' { node scripts\cdp\viewer-interaction.mjs $Chrome (Join-Path $tmp 'vi') $ev $study['CT'][0] }
 Run 'Viewer EMULATED touch 390x844 + 844x390' { node scripts\cdp\viewer-touch.mjs $Chrome (Join-Path $tmp 't1') $ev $study['CT'][0] 390 844; $a = $LASTEXITCODE; node scripts\cdp\viewer-touch.mjs $Chrome (Join-Path $tmp 't2') $ev $study['CT'][0] 844 390; $global:LASTEXITCODE = [int]($a -ne 0 -or $LASTEXITCODE -ne 0) }
 Run 'Runtime security smoke' { & $cfg.Python scripts\security_smoke.py }
+# last: restarts the backend (crash) and then the whole stack
+Run 'Restart recovery + persistence' { & $cfg.Python scripts\restart_recovery.py }
 Remove-Item -Recurse -Force $tmp -ErrorAction SilentlyContinue
 $summary | ConvertTo-Json -Depth 3 | Set-Content (Join-Path $ev "live-checks-$(Get-Date -Format yyyyMMdd-HHmmss).json")
 $failed = @($summary.Values | Where-Object { $_.exit -ne 0 }).Count

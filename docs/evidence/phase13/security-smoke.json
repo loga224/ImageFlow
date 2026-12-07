@@ -1,0 +1,178 @@
+[
+ {
+  "check": "login sets IFSESSION cookie HttpOnly + SameSite=Strict + Path=/",
+  "pass": true,
+  "detail": "Path=/; HttpOnly; SameSite=Strict"
+ },
+ {
+  "check": "session id changes at login (fixation)",
+  "pass": true,
+  "detail": "no pre-login session"
+ },
+ {
+  "check": "XSRF-TOKEN cookie SameSite=Strict",
+  "pass": true,
+  "detail": null
+ },
+ {
+  "check": "logout invalidates the session server-side",
+  "pass": true,
+  "detail": [
+   200,
+   204,
+   401
+  ]
+ },
+ {
+  "check": "state change without CSRF token refused",
+  "pass": true,
+  "detail": 403
+ },
+ {
+  "check": "security headers on /",
+  "pass": true,
+  "detail": "default-src 'self'; script-src 'self'; style-src 'self' 'uns"
+ },
+ {
+  "check": "security headers on /dashboard",
+  "pass": true,
+  "detail": "default-src 'self'; script-src 'self'; style-src 'self' 'uns"
+ },
+ {
+  "check": "security headers on /api/v1/auth/csrf",
+  "pass": true,
+  "detail": "default-src 'self'; script-src 'self'; style-src 'self' 'uns"
+ },
+ {
+  "check": "security headers on /ohif/viewer",
+  "pass": true,
+  "detail": "default-src 'self'; script-src 'self'; style-src 'self' 'uns"
+ },
+ {
+  "check": "no CORS for a foreign origin",
+  "pass": true,
+  "detail": null
+ },
+ {
+  "check": "foreign CORS preflight rejected",
+  "pass": true,
+  "detail": 401
+ },
+ {
+  "check": "unauthenticated /api/v1/patients -> 401",
+  "pass": true,
+  "detail": 401
+ },
+ {
+  "check": "unauthenticated /fhir/Patient -> 401",
+  "pass": true,
+  "detail": 401
+ },
+ {
+  "check": "unauthenticated /fhir/metadata -> 401",
+  "pass": true,
+  "detail": 401
+ },
+ {
+  "check": "unauthenticated /dicom-web/studies?StudyInstanceUID=1.2.3 -> 401",
+  "pass": true,
+  "detail": 401
+ },
+ {
+  "check": "unauthenticated /ohif/app-config.js -> 401",
+  "pass": true,
+  "detail": 401
+ },
+ {
+  "check": "unauthenticated FHIR answers with OperationOutcome",
+  "pass": true,
+  "detail": null
+ },
+ {
+  "check": "gateway rejects 11 traversal / proxy-abuse paths",
+  "pass": true,
+  "detail": "all 4xx, nothing leaked"
+ },
+ {
+  "check": "gateway rejects repeated StudyInstanceUID (parameter smuggling)",
+  "pass": true,
+  "detail": 400
+ },
+ {
+  "check": "gateway refuses unscoped/patient-level QIDO (no browsing, no prior studies)",
+  "pass": true,
+  "detail": 403
+ },
+ {
+  "check": "authorized metadata contains no internal Orthanc URL",
+  "pass": true,
+  "detail": 200
+ },
+ {
+  "check": "gateway refuses DELETE",
+  "pass": true,
+  "detail": 403
+ },
+ {
+  "check": "INFO Orthanc answer to two StudyInstanceUID parameters (the pre-fix gateway authorized the first and forwarded both)",
+  "pass": true,
+  "detail": "HTTP 200; Orthanc returned the second (unauthorized) study"
+ },
+ {
+  "check": "3 MB request body rejected before parsing (413)",
+  "pass": true,
+  "detail": 413
+ },
+ {
+  "check": "malformed input -> generic 400 without internals",
+  "pass": true,
+  "detail": 400
+ },
+ {
+  "check": "FHIR rejects excessive _count",
+  "pass": true,
+  "detail": 400
+ },
+ {
+  "check": "backend 8080 listens on loopback only",
+  "pass": true,
+  "detail": [
+   "127.0.0.1"
+  ]
+ },
+ {
+  "check": "Orthanc HTTP 8042 listens on loopback only",
+  "pass": true,
+  "detail": [
+   "127.0.0.1"
+  ]
+ },
+ {
+  "check": "ImageFlow PostgreSQL 5433 listens on loopback only",
+  "pass": true,
+  "detail": [
+   "127.0.0.1"
+  ]
+ },
+ {
+  "check": "INFO DICOM 4242 listening addresses (by design: modalities connect here; AET + host allow-list in Orthanc)",
+  "pass": true,
+  "detail": [
+   "0.0.0.0"
+  ]
+ },
+ {
+  "check": "Orthanc REST requires authentication",
+  "pass": true,
+  "detail": 401
+ },
+ {
+  "check": "no secrets or patient names in 3 local log files",
+  "pass": true,
+  "detail": [
+   "backend.err.log",
+   "backend.out.log",
+   "postgresql-2026-12-07_082454.log"
+  ]
+ }
+]

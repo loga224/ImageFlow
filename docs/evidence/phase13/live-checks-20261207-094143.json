@@ -1,0 +1,38 @@
+{
+    "API end-to-end CT/MR/DX (+FHIR, mismatch)":  {
+                                                      "exit":  0,
+                                                      "seconds":  31
+                                                  },
+    "Browser UI end-to-end (Chrome)":  {
+                                           "exit":  0,
+                                           "seconds":  56
+                                       },
+    "Responsive + keyboard + zoom matrix (Chrome)":  {
+                                                         "exit":  0,
+                                                         "seconds":  343
+                                                     },
+    "Firefox (Gecko) cross-engine check":  {
+                                               "exit":  0,
+                                               "seconds":  56
+                                           },
+    "OHIF render CT/MR/DX (Chrome)":  {
+                                          "exit":  0,
+                                          "seconds":  17
+                                      },
+    "Viewer mouse interaction (scroll, W/L, zoom)":  {
+                                                         "exit":  0,
+                                                         "seconds":  10
+                                                     },
+    "Viewer EMULATED touch 390x844 + 844x390":  {
+                                                    "exit":  0,
+                                                    "seconds":  17
+                                                },
+    "Runtime security smoke":  {
+                                   "exit":  0,
+                                   "seconds":  2
+                               },
+    "Restart recovery + persistence":  {
+                                           "exit":  0,
+                                           "seconds":  49
+                                       }
+}

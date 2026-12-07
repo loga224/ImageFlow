@@ -1,0 +1,31 @@
+{
+    "measuredAt":  "2026-12-07T09:41:45.3926110+05:30",
+    "samples":  234,
+    "intervalSeconds":  2,
+    "liveChecksExit":  0,
+    "backendPrivateMB":  {
+                             "min":  162,
+                             "max":  293,
+                             "avg":  285
+                         },
+    "orthancPrivateMB":  {
+                             "min":  0,
+                             "max":  123,
+                             "avg":  94
+                         },
+    "postgresPrivateMB":  {
+                              "min":  0,
+                              "max":  74,
+                              "avg":  59
+                          },
+    "headlessTestBrowsersPrivateMB":  {
+                                          "min":  0,
+                                          "max":  844,
+                                          "avg":  408
+                                      },
+    "systemFreeMB":  {
+                         "min":  324,
+                         "max":  1424,
+                         "avg":  783
+                     }
+}

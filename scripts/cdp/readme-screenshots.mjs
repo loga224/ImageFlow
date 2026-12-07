@@ -48,7 +48,12 @@ await viewport(390, 844); await go('/dashboard'); await shot('02-dashboard-mobil
 await viewport(1440, 900); await login('rad');
 await go('/worklist'); await shot('05-worklist');
 for (const [k, n] of [['ct', '06-viewer-ct'], ['mr', '07-viewer-mr'], ['dx', '08-viewer-dx']]) { await go(`/viewer/${ids[k]}`); await viewerReady(); await shot(n); }
+await viewport(820, 1180); await go('/worklist'); await shot('12-worklist-tablet');
+await viewport(1440, 900);
 await login('refdoc'); await go(`/reports/${ids.ct}`); await shot('10-report-final');
+await go('/interop'); await ev(`[...document.querySelectorAll('button')].find(b => b.textContent.trim() === 'ImagingStudy?_count=5')?.click()`);
+for (let i = 0; i < 60 && !(await ev(`return !!document.querySelector('.json-view')`)); i++) await sleep(250);
+await sleep(400); await shot('13-fhir-interoperability');
 await go(`/studies/${ids.ct}`); await ev(`[...document.querySelectorAll('button')].find(b => b.textContent.trim() === 'FHIR')?.click()`);
 for (let i = 0; i < 60 && !(await ev(`return !!document.querySelector('.sheet .json-view')`)); i++) await sleep(250);
 await sleep(400); await shot('11-fhir-imagingstudy');

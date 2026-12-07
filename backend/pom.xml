@@ -10,7 +10,7 @@
   </parent>
   <groupId>com.imageflow</groupId>
   <artifactId>imageflow-backend</artifactId>
-  <version>1.0.0-rc1</version>
+  <version>1.0.0</version>
   <name>ImageFlow backend</name>
   <description>ImageFlow modular monolith: auth, patients, orders, Orthanc ingestion, identity matching, reconciliation,
     reports, audit and the authorized DICOMweb/OHIF gateway. Non-clinical portfolio software.</description>

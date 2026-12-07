@@ -245,7 +245,7 @@ No remote is configured. Nothing has been pushed, tagged or published.
 
 **v1.0.0-rc1 is ready for the Phase 13 independent final acceptance review.**
 - Versions: backend `1.0.0-rc1`, frontend `1.0.0-rc1`, simulator `1.0.0rc1`.
-- Release notes: [RELEASE_NOTES_v1.0.0-rc1.md](RELEASE_NOTES_v1.0.0-rc1.md).
+- Release notes: [RELEASE_NOTES_v1.0.0.md](RELEASE_NOTES_v1.0.0.md).
 - No public tag or release exists. Publishing to GitHub waits for the owner's approval.
 
 ## 15. Startup and demonstration commands
@@ -273,7 +273,7 @@ scripts\measure-under-load.ps1         # the same, with memory sampling
 
 ## 16. Instructions for the independent final reviewer (Phase 13)
 
-1. **Read** README.md, this report, [API.md](API.md), [RELEASE_NOTES](RELEASE_NOTES_v1.0.0-rc1.md) and
+1. **Read** README.md, this report, [API.md](API.md), [RELEASE_NOTES](RELEASE_NOTES_v1.0.0.md) and
    THIRD_PARTY_NOTICES.md. Then inspect `git log` and `git show --stat HEAD~1..HEAD`.
 2. **Reproduce:**
    - run `scripts\check-env.ps1`, `scripts\run-tests.ps1` and `scripts\start-imageflow.ps1`;

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "imageflow-sim"
-version = "1.0.0rc1"
+version = "1.0.0"
 description = "ImageFlow virtual modality simulator: prepares fictional DICOM studies and sends them with real C-STORE. Non-clinical."
 requires-python = ">=3.11"
 license = "MIT"

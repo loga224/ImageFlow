@@ -1,14 +1,14 @@
 # Runs scripts\run-live-checks.ps1 while sampling memory every 2 s (ImageFlow processes, the headless test browsers and free
-# RAM). Writes docs\evidence\phase9-12\hardware-under-load.json. Read-only towards all other processes.
+# RAM). Writes docs\evidence\phase13\hardware-under-load.json. Read-only towards all other processes.
 . "$PSScriptRoot\common.ps1"
-$ev = Join-Path $Root 'docs\evidence\phase9-12'
+$ev = Join-Path $Root 'docs\evidence\phase13'
 $stop = Join-Path $env:TEMP "imageflow-sampler-stop-$(Get-Random)"
 $out = Join-Path $env:TEMP "imageflow-samples-$(Get-Random).csv"
 $job = Start-Job -ArgumentList $Root, $LocalState, $stop, $out -ScriptBlock {
     param($Root, $LocalState, $stop, $out)
     "t,backendMB,orthancMB,postgresMB,testBrowsersMB,freeMB" | Set-Content $out
     while (-not (Test-Path $stop)) {
-        $b = Get-Process -Id (Get-Content (Join-Path $LocalState 'backend.pid')) -ErrorAction SilentlyContinue
+        $b = Get-Process -Id (Get-Content (Join-Path $LocalState 'backend.pid') -ErrorAction SilentlyContinue) -ErrorAction SilentlyContinue | Where-Object { $_.ProcessName -eq 'java' }
         $o = Get-Process Orthanc -ErrorAction SilentlyContinue | Where-Object { $_.Path -like "$Root*" }
         $p = Get-Process postgres -ErrorAction SilentlyContinue | Where-Object { $_.Path -like "$Root*" }
         $br = Get-CimInstance Win32_Process -Filter "Name='chrome.exe' OR Name='firefox.exe'" | Where-Object { $_.CommandLine -like '*imageflow-live-*' }

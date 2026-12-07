@@ -1,0 +1,102 @@
+{
+ "startedAt": "2026-12-07T09:40:48.939625",
+ "steps": [
+  {
+   "step": "baseline recorded",
+   "ok": true,
+   "detail": {
+    "patients": 9,
+    "orders": 10,
+    "studies": 11
+   }
+  },
+  {
+   "step": "backend stopped abruptly (crash)",
+   "ok": true,
+   "detail": {
+    "healthyAfterStop": false
+   }
+  },
+  {
+   "step": "64 CT instances sent by C-STORE while the backend is DOWN",
+   "ok": true,
+   "detail": [
+    "Run totals:   expected 64 \u00c2\u00b7 transmitted (success+warning) 64 \u00c2\u00b7 failure 0 \u00c2\u00b7 remaining 0",
+    "Note: C-STORE responses are the receiver's claims; completeness is verified against the PACS, not here."
+   ]
+  },
+  {
+   "step": "backend restarted",
+   "ok": true,
+   "detail": {
+    "secondsDown": 11.5
+   }
+  },
+  {
+   "step": "study sent during the outage detected after restart (checkpoint resumed)",
+   "ok": true,
+   "detail": {
+    "identityState": "MATCHED",
+    "completenessState": "RECEIVING",
+    "completenessReason": "NO_MANIFEST",
+    "receivedCount": 64
+   }
+  },
+  {
+   "step": "matched to its order by exact identifiers",
+   "ok": true,
+   "detail": "ACC-5011"
+  },
+  {
+   "step": "no manifest -> AWAITING_VERIFICATION, never claimed complete",
+   "ok": true,
+   "detail": "RECEIVING"
+  },
+  {
+   "step": "each instance referenced exactly once (no duplicates after replay)",
+   "ok": true,
+   "detail": [
+    {
+     "seriesInstanceUid": "2.25.151107538139249395005645337499603329538",
+     "received": 64,
+     "expected": null
+    }
+   ]
+  },
+  {
+   "step": "existing patients, orders, studies and the FINAL report persisted unchanged (backend restart)",
+   "ok": true,
+   "detail": {
+    "patients": 10,
+    "orders": 11,
+    "studies": 12,
+    "changedExistingStudies": [],
+    "finalReportUnchanged": true,
+    "fhirReport": 200
+   }
+  },
+  {
+   "step": "full stack stopped (backend, Orthanc, PostgreSQL)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "step": "full stack started",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "step": "everything persisted after a full stack restart",
+   "ok": true,
+   "detail": {
+    "patients": 10,
+    "orders": 11,
+    "studies": 12,
+    "changedExistingStudies": [],
+    "finalReportUnchanged": true,
+    "fhirReport": 200
+   }
+  }
+ ],
+ "result": "SUCCESS"
+}

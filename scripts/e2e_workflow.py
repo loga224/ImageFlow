@@ -69,7 +69,7 @@ def step(name, fn):
 
 def finish(ok):
     report["result"] = "SUCCESS" if ok else "FAILED"
-    out = ROOT / "docs" / "evidence" / "phase9-12"
+    out = ROOT / "docs" / "evidence" / "phase13"
     out.mkdir(parents=True, exist_ok=True)
     f = out / f"e2e-{datetime.now():%Y%m%d-%H%M%S}{'' if ok else '-FAILED'}.json"
     f.write_text(json.dumps(report, indent=2, default=str))
@@ -77,10 +77,10 @@ def finish(ok):
 
 
 def sim(*args, env_api=True):
-    env = dict(os.environ)
+    env = dict(os.environ, PYTHONIOENCODING="utf-8")   # decode the simulator's "·" etc. correctly on Windows consoles
     if env_api:
         env.update({"IMAGEFLOW_API_URL": BASE, "IMAGEFLOW_API_KEY": ENV["IMAGEFLOW_SIMULATOR_API_KEY"]})
-    p = subprocess.run([PY, "-m", "imageflow_sim", *args], cwd=ROOT / "simulator", capture_output=True, text=True, env=env)
+    p = subprocess.run([PY, "-m", "imageflow_sim", *args], cwd=ROOT / "simulator", capture_output=True, text=True, encoding="utf-8", env=env)
     if p.returncode != 0:
         raise AssertionError(f"simulator {args[0]} exit {p.returncode}: {p.stdout[-500:]} {p.stderr[-500:]}")
     return p.stdout

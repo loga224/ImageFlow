@@ -6,7 +6,6 @@ import com.imageflow.security.AccessPolicy;
 import com.imageflow.security.AppUser;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
-import jakarta.servlet.http.HttpSession;
 import org.springframework.jdbc.core.simple.JdbcClient;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
@@ -24,7 +23,6 @@ import java.net.http.HttpResponse;
 import java.nio.charset.StandardCharsets;
 import java.time.Duration;
 import java.util.Base64;
-import java.util.HashMap;
 import java.util.Map;
 import java.util.Set;
 import java.util.regex.Pattern;
@@ -43,7 +41,6 @@ public class DicomWebGateway {
     static final Set<String> INSTANCE_TAILS = Set.of("metadata", "rendered", "thumbnail", "frames", "bulk");
     static final Set<String> QUERY_PARAMS = Set.of("includefield", "limit", "offset", "StudyInstanceUID");
     static final long JSON_LIMIT = 20L * 1024 * 1024;
-    static final String SESSION_CACHE = "imageflow.dicomweb.authorized";
 
     private final JdbcClient jdbc;
     private final AccessPolicy policy;
@@ -85,7 +82,7 @@ public class DicomWebGateway {
             studyUid = seg[1];
             if (!valid(studyUid) || !shapeOk(seg)) { deny(res, 404, "Not found"); return; }
         }
-        Map<String, Object> study = authorizedStudy(u, studyUid, req.getSession(false));
+        Map<String, Object> study = authorizedStudy(u, studyUid);
         if (study == null) {
             audit.record(u.username(), u.role().name(), "ACCESS_DENIED", "STUDY_UID", studyUid, "DENIED", "dicomweb " + (raw.length() > 120 ? raw.substring(0, 120) : raw));
             deny(res, 404, "Not found"); return;
@@ -113,15 +110,10 @@ public class DicomWebGateway {
 
     static boolean valid(String uid) { return uid != null && uid.length() <= 64 && UID.matcher(uid).matches(); }
 
-    @SuppressWarnings("unchecked")
-    private Map<String, Object> authorizedStudy(AppUser u, String studyUid, HttpSession session) {
-        Map<String, Long> cache = session == null ? null : (Map<String, Long>) session.getAttribute(SESSION_CACHE);
+    /** Authorization is evaluated on every request (no caching), so revoked access takes effect immediately. */
+    private Map<String, Object> authorizedStudy(AppUser u, String studyUid) {
         var study = policy.studyByUid(studyUid);   // exactly one, or none (collisions never resolve)
         if (study.isEmpty() || !policy.canViewImages(u, study.get())) return null;
-        if (session != null) {
-            if (cache == null) { cache = new HashMap<>(); session.setAttribute(SESSION_CACHE, cache); }
-            cache.put(studyUid, System.currentTimeMillis());
-        }
         return study.get();
     }
 

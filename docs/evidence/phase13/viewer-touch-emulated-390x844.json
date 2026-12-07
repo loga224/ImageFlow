@@ -1,0 +1,21 @@
+{
+ "mode": "EMULATED touch (Chrome DevTools), not a physical device",
+ "viewport": "390x844",
+ "login": 200,
+ "before": {
+  "wl": "W: 400 L: 40",
+  "slice": "I:64 (1/64)",
+  "tour": false,
+  "viewport": "314x674"
+ },
+ "oneFingerDrag": {
+  "wlBefore": "W: 400 L: 40",
+  "wlAfter": "W: 520 L: 120",
+  "windowLevelChanged": true
+ },
+ "pinch": {
+  "pixelsChanged": true,
+  "wlUnchanged": true
+ },
+ "pass": true
+}

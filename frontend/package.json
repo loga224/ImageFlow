@@ -1,7 +1,7 @@
 {
   "name": "imageflow-frontend",
   "private": true,
-  "version": "1.0.0-rc1",
+  "version": "1.0.0",
   "type": "module",
   "license": "MIT",
   "description": "ImageFlow web application (React + TypeScript + Tailwind). Non-clinical portfolio software.",

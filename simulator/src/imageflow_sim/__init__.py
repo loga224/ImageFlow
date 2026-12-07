@@ -5,4 +5,4 @@ imaging physics, and it never declares a study complete: completeness is verifie
 against what the PACS actually holds.
 """
 
-__version__ = "1.0.0rc1"
+__version__ = "1.0.0"

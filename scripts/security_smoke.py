@@ -2,7 +2,7 @@
 
 Usage:  simulator\\.venv\\Scripts\\python scripts\\security_smoke.py
 Checks cookies, headers, sessions, CORS, gateway path/parameter abuse, request limits, error hygiene, network binding,
-Orthanc exposure and secrets/patient names in logs. Writes docs/evidence/phase9-12/security-smoke.json. Exit 0 = all pass.
+Orthanc exposure and secrets/patient names in logs. Writes docs/evidence/phase13/security-smoke.json. Exit 0 = all pass.
 """
 import http.client
 import json
@@ -154,7 +154,7 @@ def main():
             leaks.append((p.name, "patient name"))
     check(f"no secrets or patient names in {len(logs)} local log files", not leaks, leaks or [p.name for p in logs][:8])
 
-    out = ROOT / "docs" / "evidence" / "phase9-12" / "security-smoke.json"
+    out = ROOT / "docs" / "evidence" / "phase13" / "security-smoke.json"
     out.write_text(json.dumps(results, indent=1))
     failed = [r for r in results if not r["pass"]]
     print(f"\n{len(results) - len(failed)}/{len(results)} passed -> {out}")

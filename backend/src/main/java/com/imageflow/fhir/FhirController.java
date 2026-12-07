@@ -42,7 +42,7 @@ import java.util.stream.Collectors;
 public class FhirController {
 
     public static final MediaType FHIR_JSON = MediaType.parseMediaType("application/fhir+json;charset=UTF-8");
-    public static final String VERSION = "1.0.0-rc1";
+    public static final String VERSION = "1.0.0";
     static final int DEFAULT_COUNT = 20, MAX_COUNT = 100, MAX_OFFSET = 10_000;
     static final Set<String> RESULT_PARAMS = Set.of("_count", "_offset", "_format", "_pretty");
     static final Set<String> PATIENT_PARAMS = Set.of("_id", "identifier", "family", "name");

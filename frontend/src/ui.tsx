@@ -19,11 +19,11 @@ export function useApi<T>(path: string | null, deps: unknown[] = []) {
   return { data, error, loading, reload: () => setTick((t) => t + 1), setData };
 }
 
-/* ---------------------------------------------------------------- status language (UI_UX_DESIGN Â§5) */
+/* ---------------------------------------------------------------- status language (UI_UX_DESIGN §5) */
 const STATUS: Record<string, [string, string]> = {
   RECEIVING: ['Receiving', 'info'], AWAITING_VERIFICATION: ['Awaiting verification', 'warn'], VERIFIED_COMPLETE: ['Verified complete', 'ok'],
   INCOMPLETE: ['Incomplete', 'bad'], CONFLICT: ['Conflict', 'bad'], MISSING_IN_PACS: ['Missing in PACS', 'bad'],
-  PENDING: ['Matchingâ€¦', 'neu'], MATCHED: ['Linked', 'ok'], UNMATCHED: ['Unmatched', 'att'], REJECTED: ['Rejected', 'neu'],
+  PENDING: ['Matching…', 'neu'], MATCHED: ['Linked', 'ok'], UNMATCHED: ['Unmatched', 'att'], REJECTED: ['Rejected', 'neu'],
   AVAILABLE: ['Available', 'ok'], SCHEDULED: ['Scheduled', 'info'], IN_PROGRESS: ['In progress', 'info'], IMAGES_AVAILABLE: ['Images available', 'ok'],
   REPORTED: ['Reported', 'ok'], CANCELLED: ['Cancelled', 'neu'], DRAFT: ['Draft', 'warn'], FINAL: ['Final', 'ok'], NONE: ['Not started', 'neu'],
   UP: ['Operational', 'ok'], DEGRADED: ['Degraded', 'warn'], DOWN: ['Down', 'bad'], ACTIVE: ['Active', 'ok'], DISABLED: ['Disabled', 'neu'], LOCKED: ['Locked', 'bad']
@@ -69,7 +69,7 @@ export function ErrorState({ error, retry }: { error: ApiError | Error; retry?: 
   return (
     <div className="empty err" role="alert">
       <div className="ei"><AlertCircle className="i i-20" aria-hidden /></div>
-      <h3>{(error as ApiError).status === 404 ? 'Not found' : 'Couldnâ€™t load this'}</h3>
+      <h3>{(error as ApiError).status === 404 ? 'Not found' : 'Couldn’t load this'}</h3>
       <p>{error.message}</p>
       {retry && <button className="btn" onClick={retry}><RefreshCw className="i" aria-hidden />Retry</button>}
     </div>
@@ -78,7 +78,7 @@ export function ErrorState({ error, retry }: { error: ApiError | Error; retry?: 
 export function Skeleton({ rows = 6 }: { rows?: number }) {
   return (
     <div className="card" aria-busy="true">
-      <span className="sr-only" role="status">Loadingâ€¦</span>
+      <span className="sr-only" role="status">Loading…</span>
       {Array.from({ length: rows }).map((_, i) => <div className="skel-row" key={i}><div className="skel" /><div className="skel" /><div className="skel" /><div className="skel" /></div>)}
     </div>
   );
@@ -86,7 +86,7 @@ export function Skeleton({ rows = 6 }: { rows?: number }) {
 export function Spinner() { return <Loader2 className="i spin" aria-hidden />; }
 
 export interface Col<T> { h: ReactNode; cls?: string; cell: (r: T) => ReactNode }
-/** Table on â‰¥768 px, cards below (same data and actions) â€” RESPONSIVE_DESIGN_PLAN Â§2. */
+/** Table on ≥768 px, cards below (same data and actions) — RESPONSIVE_DESIGN_PLAN §2. */
 export function ListView<T>({ rows, cols, card, onRow, empty, total, page, pages, onPage }: {
   rows: T[]; cols: Col<T>[]; card: (r: T) => ReactNode; onRow?: (r: T) => void; empty: ReactNode;
   total?: number; page?: number; pages?: number; onPage?: (p: number) => void;
@@ -119,7 +119,7 @@ export function ListView<T>({ rows, cols, card, onRow, empty, total, page, pages
 function Pager({ total, page, pages, onPage }: { total: number; page: number; pages: number; onPage: (p: number) => void }) {
   return (
     <div className="pager">
-      <span>{total} result{total === 1 ? '' : 's'} Â· page {page + 1} of {Math.max(pages, 1)}</span>
+      <span>{total} result{total === 1 ? '' : 's'} · page {page + 1} of {Math.max(pages, 1)}</span>
       <span className="row">
         <button className="btn btn-sm" disabled={page <= 0} onClick={() => onPage(page - 1)}>Previous</button>
         <button className="btn btn-sm" disabled={page + 1 >= pages} onClick={() => onPage(page + 1)}>Next</button>

@@ -58,7 +58,7 @@ export function Shell({ children }: { children: ReactNode }) {
         <aside className="sidebar" id="sidebar" aria-label="Primary">
           <div className="brand">
             <span className="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8.5 4.5L12 12 3.5 7.5z" /><path d="m3.5 12 8.5 4.5 8.5-4.5M3.5 16.5 12 21l8.5-4.5" /></svg></span>
-            <span className="brand-name">ImageFlow</span><span className="brand-tag">v1.0 RC</span>
+            <span className="brand-name">ImageFlow</span><span className="brand-tag">v1.0</span>
           </div>
           <nav className="nav">
             {NAV.map((g) => {
