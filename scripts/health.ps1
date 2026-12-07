@@ -15,7 +15,7 @@ $procs = @()
 $procs += Get-Process Orthanc -ErrorAction SilentlyContinue | Where-Object { $_.Path -like "$Root*" -or $_.Path -eq $cfg.OrthancExe }
 $procs += Get-Process postgres -ErrorAction SilentlyContinue | Where-Object { $_.Path -like "$Root*" }
 $pidFile = Join-Path $LocalState 'backend.pid'
-if (Test-Path $pidFile) { $procs += Get-Process -Id (Get-Content $pidFile) -ErrorAction SilentlyContinue }
+$b = Get-OwnedProcess $pidFile 'backend'; if ($b) { $procs += $b }
 $mb = [math]::Round(($procs | Measure-Object PrivateMemorySize64 -Sum).Sum / 1MB)
 $free = [math]::Round((Get-CimInstance Win32_OperatingSystem).FreePhysicalMemory / 1KB)
 "    memory: ImageFlow processes ~$mb MB private; free RAM $free MB"

@@ -34,6 +34,23 @@ function Get-ImageFlowConfig {
 
 $Script:DataMarker = '.imageflow-data'
 
+# Returns the process recorded in an ImageFlow PID file ONLY if it is really ImageFlow's process: Windows reuses PIDs (for
+# example after a reboot), so a stale PID file must never make a script trust - or stop - an unrelated process.
+# kind 'orthanc': Orthanc.exe at the configured path; kind 'backend': java running imageflow-backend.jar.
+function Get-OwnedProcess([string]$pidFile, [ValidateSet('orthanc', 'backend')][string]$kind) {
+    if (-not (Test-Path $pidFile)) { return $null }
+    $procId = 0
+    if (-not [int]::TryParse((Get-Content $pidFile -Raw).Trim(), [ref]$procId)) { return $null }
+    $w = Get-CimInstance Win32_Process -Filter "ProcessId=$procId" -ErrorAction SilentlyContinue
+    if (-not $w) { return $null }
+    $ok = switch ($kind) {
+        'orthanc' { $w.Name -eq 'Orthanc.exe' -and $w.ExecutablePath -and ((Resolve-Path $w.ExecutablePath).Path -eq (Resolve-Path (Get-ImageFlowConfig).OrthancExe -ErrorAction SilentlyContinue).Path) }
+        'backend' { $w.Name -eq 'java.exe' -and $w.CommandLine -like '*imageflow-backend.jar*' }
+    }
+    if ($ok) { return Get-Process -Id $procId -ErrorAction SilentlyContinue }
+    return $null
+}
+
 # Creates the ImageFlow data directory with an ownership marker. Refuses a non-empty folder that is not marked as ImageFlow's,
 # so a mistyped IMAGEFLOW_DATA can never make ImageFlow write into (or the reset script delete from) unrelated data.
 function Initialize-DataDir($cfg) {

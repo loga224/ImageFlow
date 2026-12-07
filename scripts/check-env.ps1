@@ -31,7 +31,7 @@ Check 'Docker' { docker --version } -Optional
 
 Write-Step 'Orthanc (native, user-level)'
 if (Test-Path $cfg.OrthancExe) { Write-Ok "Orthanc binary: $($cfg.OrthancExe)" }
-else { Write-Host "    BLOCKED Orthanc binary not found at $($cfg.OrthancExe). Download the Windows 64-bit Orthanc + DICOMweb plugin from orthanc.uclouvain.be (unreachable from this network on 2026-12-03) into tools\orthanc\." -ForegroundColor Yellow }
+else { Write-Fail "Orthanc binary not found at $($cfg.OrthancExe). Run scripts\setup-orthanc.ps1 -Installer <OrthancInstaller-Win64.exe> (see its header), or set ORTHANC_EXE / ORTHANC_PLUGINS in .env."; $fail++ }
 $envFile = Join-Path $Root '.env'
 if (Test-Path $envFile) {
     try { Assert-Secret $cfg; Write-Ok '.env Orthanc secret present' } catch { Write-Fail $_ ; $fail++ }

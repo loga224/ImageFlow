@@ -1,0 +1,188 @@
+{
+ "startedAt": "2026-12-07T02:53:04.753Z",
+ "steps": [
+  {
+   "step": "1 technician signs in through the login form",
+   "ok": true,
+   "seconds": 1.973,
+   "detail": "Hello, Vikram"
+  },
+  {
+   "step": "2 wrong password is rejected with a message",
+   "ok": true,
+   "seconds": 0.542,
+   "detail": "Username or password is incorrect, or the account is temporarily locked after repeated failures."
+  },
+  {
+   "step": "3 technician signs in again",
+   "ok": true,
+   "seconds": 0.904,
+   "detail": "Hello, Vikram"
+  },
+  {
+   "step": "4 technician registers a fictional patient via the form",
+   "ok": true,
+   "seconds": 1.19,
+   "detail": {
+    "title": "MENON, Asha",
+    "id": "4fbae446-46c7-4d83-8c6e-15257fabdef3"
+   }
+  },
+  {
+   "step": "5 technician creates a CT order from the patient profile",
+   "ok": true,
+   "seconds": 0.641,
+   "detail": {
+    "toast": "Order ORD-5017 createdAccession ACC-5017 · CT Chest",
+    "orderNumber": "ORD-5017",
+    "accession": "ACC-5017",
+    "id": "e1cdbcf6-3ff0-410d-a117-a8d7fde596ab",
+    "status": "SCHEDULED"
+   }
+  },
+  {
+   "step": "6 simulator sends the CT study by real C-STORE (job file from the order)",
+   "ok": true,
+   "seconds": 3.017,
+   "detail": [
+    "Note: C-STORE responses are the receiver's claims; completeness is verified against the PACS, not here.",
+    "Transmission result reported to ImageFlow (HTTP 200)"
+   ]
+  },
+  {
+   "step": "7 study appears, linked and verified complete (polled through the API the UI uses)",
+   "ok": true,
+   "seconds": 2.461,
+   "detail": {
+    "id": "21844e24-c4b0d83c-f3dad1bc-be557091-62255812",
+    "seconds": 2.46,
+    "counts": "64/64"
+   }
+  },
+  {
+   "step": "8 technician sees the study detail: Linked + Verified complete, 64/64/64",
+   "ok": true,
+   "seconds": 0.703,
+   "detail": "64/64/64"
+  },
+  {
+   "step": "9 radiologist signs in; study is on the worklist",
+   "ok": true,
+   "seconds": 1.896,
+   "detail": "ACC-5017"
+  },
+  {
+   "step": "10 radiologist opens the integrated viewer; OHIF renders the CT via the gateway",
+   "ok": true,
+   "seconds": 3.399,
+   "detail": {
+    "distinctColours": 13
+   }
+  },
+  {
+   "step": "11 radiologist creates, writes and saves a draft report",
+   "ok": true,
+   "seconds": 1.185,
+   "detail": "Saved 7 Dec, 08:23"
+  },
+  {
+   "step": "12 radiologist finalizes the report (confirmation dialog); it becomes read-only",
+   "ok": true,
+   "seconds": 0.532,
+   "detail": "final"
+  },
+  {
+   "step": "13 requesting doctor signs in and reads the final report",
+   "ok": true,
+   "seconds": 1.915,
+   "detail": true
+  },
+  {
+   "step": "14 order shows REPORTED for the requesting doctor",
+   "ok": true,
+   "seconds": 0.628,
+   "detail": "Reported"
+  },
+  {
+   "step": "15 requesting doctor opens the FHIR DiagnosticReport in the UI and copies the JSON",
+   "ok": true,
+   "seconds": 2.051,
+   "detail": "DiagnosticReport final, references ImagingStudy"
+  },
+  {
+   "step": "16 FHIR Patient + ImagingStudy + DiagnosticReport retrieved by the requesting doctor",
+   "ok": true,
+   "seconds": 0.237,
+   "detail": {
+    "patient": "4fbae446-46c7-4d83-8c6e-15257fabdef3",
+    "study": "21844e24-c4b0d83c-f3dad1bc-be557091-62255812",
+    "instances": 64,
+    "report": "6c90c177-7046-461f-8b43-955311a414d4"
+   }
+  },
+  {
+   "step": "17 a different referring doctor cannot open the study or its FHIR records (not found, no data shown)",
+   "ok": true,
+   "seconds": 1.874,
+   "detail": {
+    "ui": "Not found",
+    "fhir": {
+     "patient": 404,
+     "study": 404,
+     "report": 404,
+     "search": 0
+    }
+   }
+  },
+  {
+   "step": "18 technician creates a second order; the modality sends it WITHOUT the issuer (mismatch)",
+   "ok": true,
+   "seconds": 3.598,
+   "detail": {
+    "orderNumber": "ORD-5018",
+    "accession": "ACC-5018",
+    "uid": "2.25.245656723059792050410107787860015002844",
+    "studyId": "55f32be8-228c24d3-13714013-90db3f7c-46e762e5"
+   }
+  },
+  {
+   "step": "19 mismatched study appears in the reconciliation queue as \"Missing issuer\"",
+   "ok": true,
+   "seconds": 2.914,
+   "detail": "55f32be8-228c24d3-13714013-90db3f7c-46e762e5"
+  },
+  {
+   "step": "20 technician links it in the Resolve panel (candidate by exact ID, valid order, reason) -> Linked manually",
+   "ok": true,
+   "seconds": 1.146,
+   "detail": "Linked manually"
+  },
+  {
+   "step": "21 a second mismatched study for the same accession is rejected through the dialog (hidden, audited)",
+   "ok": true,
+   "seconds": 4.867,
+   "detail": "REJECTED"
+  },
+  {
+   "step": "22 the manually linked study reaches the radiology worklist (images verified complete)",
+   "ok": true,
+   "seconds": 1.811,
+   "detail": "ACC-5018"
+  }
+ ],
+ "patient": "UIIOJP9",
+ "order": {
+  "toast": "Order ORD-5017 createdAccession ACC-5017 · CT Chest",
+  "orderNumber": "ORD-5017",
+  "accession": "ACC-5017",
+  "id": "e1cdbcf6-3ff0-410d-a117-a8d7fde596ab",
+  "status": "SCHEDULED"
+ },
+ "study": {
+  "id": "21844e24-c4b0d83c-f3dad1bc-be557091-62255812",
+  "seconds": 2.46,
+  "counts": "64/64"
+ },
+ "result": "SUCCESS",
+ "jsErrors": []
+}

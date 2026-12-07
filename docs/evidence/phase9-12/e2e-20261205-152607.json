@@ -1,0 +1,267 @@
+{
+  "startedAt": "2026-12-05T15:26:01.153235",
+  "steps": [
+    {
+      "step": "1 administrator signs in; PACS status UP",
+      "ok": true,
+      "seconds": 0.133,
+      "detail": {
+        "pacs": "UP",
+        "version": "1.13.1"
+      }
+    },
+    {
+      "step": "2 technician signs in",
+      "ok": true,
+      "seconds": 0.112,
+      "detail": "TECHNICIAN"
+    },
+    {
+      "step": "3 technician registers fictional patient",
+      "ok": true,
+      "seconds": 0.006,
+      "detail": {
+        "id": "427ed33b-7aed-47d8-b8a5-b29a08d33a3d",
+        "identifier": "NHD89F7",
+        "issuer": "IMAGEFLOW-DEMO",
+        "familyName": "Kumar",
+        "givenName": "Ravi",
+        "birthDate": "1981-03-14",
+        "sex": "M",
+        "orderCount": 0,
+        "lastStudyAt": null,
+        "createdAt": "2026-12-05T09:56:01.400+00:00",
+        "version": 0
+      }
+    },
+    {
+      "step": "4-5 technician creates MR order; accession generated",
+      "ok": true,
+      "seconds": 0.006,
+      "detail": {
+        "id": "36048a92-da51-4e27-bd6b-ba9782c6e350",
+        "orderNumber": "ORD-5013",
+        "accessionNumber": "ACC-5013",
+        "modality": "MR",
+        "status": "SCHEDULED",
+        "examCode": "MR_BRAIN",
+        "exam": "MR Brain",
+        "clinicalNote": null,
+        "createdAt": "2026-12-05T09:56:01.409+00:00",
+        "patientId": "427ed33b-7aed-47d8-b8a5-b29a08d33a3d",
+        "familyName": "Kumar",
+        "givenName": "Ravi",
+        "patientIdentifier": "NHD89F7",
+        "issuer": "IMAGEFLOW-DEMO",
+        "requestingUserId": "e8c21668-7983-4bcc-9d84-4c3f40adcc0b",
+        "requester": "Dr. Arjun Shah",
+        "studyId": null
+      }
+    },
+    {
+      "step": "6 simulator prepares synthetic MR study",
+      "ok": true,
+      "seconds": 0.436,
+      "detail": "Prepared run: runs\\40617d1a-abeb-4054-a54e-8d5b59e5b237\n  Manifest ID:        40617d1a-abeb-4054-a54e-8d5b59e5b237\n  Study Instance UID: 2.25.229071468363111776111665054408984245704\n  Patient ID/issuer:  NHD89F7 / IMAGEFLOW-DEMO   Accession: ACC-5013\n  Expected instances: 20 in 1 series\n"
+    },
+    {
+      "step": "7-8 simulator registers manifest and sends real C-STORE",
+      "ok": true,
+      "seconds": 0.534,
+      "detail": [
+        "This session: attempted 20 \u00c2\u00b7 success 20 \u00c2\u00b7 warning 0 \u00c2\u00b7 failure 0 \u00c2\u00b7 not sent 0 \u00c2\u00b7 0.25 s",
+        "Run totals:   expected 20 \u00c2\u00b7 transmitted (success+warning) 20 \u00c2\u00b7 failure 0 \u00c2\u00b7 remaining 0",
+        "Note: C-STORE responses are the receiver's claims; completeness is verified against the PACS, not here.",
+        "Transmission result reported to ImageFlow (HTTP 200)"
+      ]
+    },
+    {
+      "step": "9-12 Orthanc stores; ImageFlow detects, matches identifiers, verifies all SOP UIDs",
+      "ok": true,
+      "seconds": 4.054,
+      "detail": {
+        "id": "e5adbab5-3165cbda-86f9c11a-b9d04fc0-8e079370",
+        "studyInstanceUid": "2.25.229071468363111776111665054408984245704",
+        "description": "MR Brain",
+        "modalities": "MR",
+        "accessionNumber": "ACC-5013",
+        "identityState": "MATCHED",
+        "identityReason": null,
+        "identityMethod": "AUTO",
+        "completenessState": "VERIFIED_COMPLETE",
+        "completenessReason": null,
+        "flags": "",
+        "collisionReason": null,
+        "available": true,
+        "expectedCount": 20,
+        "verifiedCount": 20,
+        "receivedCount": 20,
+        "firstReceivedAt": "2026-12-05T09:56:04.623+00:00",
+        "lastReceivedAt": "2026-12-05T09:56:04.828+00:00",
+        "dicomPatientId": "NHD89F7",
+        "dicomIssuer": "IMAGEFLOW-DEMO",
+        "dicomPatientName": "KUMAR^RAVI",
+        "patient": {
+          "id": "427ed33b-7aed-47d8-b8a5-b29a08d33a3d",
+          "familyName": "Kumar",
+          "givenName": "Ravi",
+          "identifier": "NHD89F7",
+          "issuer": "IMAGEFLOW-DEMO",
+          "birthDate": "1981-03-14",
+          "sex": "M"
+        },
+        "order": {
+          "id": "36048a92-da51-4e27-bd6b-ba9782c6e350",
+          "orderNumber": "ORD-5013",
+          "exam": "MR Brain",
+          "status": "IMAGES_AVAILABLE"
+        },
+        "reportId": null,
+        "reportStatus": null,
+        "canViewImages": true,
+        "canReport": false,
+        "canReconcile": false
+      }
+    },
+    {
+      "step": "13-14 study on radiology worklist; radiologist signs in",
+      "ok": true,
+      "seconds": 0.005,
+      "detail": 1
+    },
+    {
+      "step": "15 radiologist opens study (viewer launch audited)",
+      "ok": true,
+      "seconds": 0.004,
+      "detail": {
+        "viewerUrl": "/ohif/viewer?StudyInstanceUIDs=2.25.229071468363111776111665054408984245704",
+        "warning": null
+      }
+    },
+    {
+      "step": "16 OHIF data path: authorized QIDO/WADO metadata + pixel frame retrieved via gateway",
+      "ok": true,
+      "seconds": 0.045,
+      "detail": {
+        "metadataInstances": 20,
+        "frameBytes": 131565,
+        "frameContentType": "multipart/related; type=\"application/octet-stream; transfer-"
+      }
+    },
+    {
+      "step": "17 radiologist drafts fictional report",
+      "ok": true,
+      "seconds": 0.005,
+      "detail": {
+        "id": "d46d9cda-9f83-401c-b492-1ebebca32bde",
+        "studyId": "e5adbab5-3165cbda-86f9c11a-b9d04fc0-8e079370",
+        "orderNumber": "ORD-5013",
+        "status": "DRAFT",
+        "findings": "",
+        "impression": "",
+        "authorId": "408af13f-2c9e-4a8e-a636-3e68db0179e8",
+        "authorName": "Dr. Meera Iyer",
+        "finalizedBy": null,
+        "finalizedAt": null,
+        "createdAt": "2026-12-05T09:56:06.601+00:00",
+        "updatedAt": "2026-12-05T09:56:06.601+00:00",
+        "version": 0,
+        "studyVerified": true,
+        "disclaimer": "Demonstration report - not a clinical diagnosis. Fictional data."
+      }
+    },
+    {
+      "step": "18 radiologist finalizes report",
+      "ok": true,
+      "seconds": 0.006,
+      "detail": "FINAL"
+    },
+    {
+      "step": "19-20 referring doctor views authorized study + final report",
+      "ok": true,
+      "seconds": 0.032,
+      "detail": [
+        "FINAL",
+        "/ohif/viewer?StudyInstanceUIDs=2.25.229071468363111776111665054408984245704"
+      ]
+    },
+    {
+      "step": "security: other referring doctor is denied (404)",
+      "ok": true,
+      "seconds": 0.202,
+      "detail": [
+        {
+          "type": "urn:imageflow:problem:not-found",
+          "title": "Not Found",
+          "status": 404,
+          "detail": "Study not found",
+          "instance": "/api/v1/studies/e5adbab5-3165cbda-86f9c11a-b9d04fc0-8e079370",
+          "code": "not-found"
+        },
+        404
+      ]
+    },
+    {
+      "step": "21 FHIR Patient retrieved by the referring doctor",
+      "ok": true,
+      "seconds": 0.017,
+      "detail": {
+        "id": "427ed33b-7aed-47d8-b8a5-b29a08d33a3d",
+        "identifier": "NHD89F7",
+        "gender": "male",
+        "birthDate": "1981-03-14"
+      }
+    },
+    {
+      "step": "22 FHIR ImagingStudy matches the DICOM study (UIDs, counts, subject)",
+      "ok": true,
+      "seconds": 0.038,
+      "detail": {
+        "studyUid": "2.25.229071468363111776111665054408984245704",
+        "series": 1,
+        "instances": 20,
+        "modality": "MR"
+      }
+    },
+    {
+      "step": "23 FHIR DiagnosticReport (final) with resolvable references",
+      "ok": true,
+      "seconds": 0.027,
+      "detail": {
+        "id": "d46d9cda-9f83-401c-b492-1ebebca32bde",
+        "status": "final",
+        "code": "18748-4",
+        "conclusion": "Demonstration report for workflow testing. Not a clinical di"
+      }
+    },
+    {
+      "step": "24 unauthorized doctor cannot retrieve the same FHIR records",
+      "ok": true,
+      "seconds": 0.262,
+      "detail": {
+        "patient": 404,
+        "imagingStudy": 404,
+        "reportSearchTotal": 0,
+        "identifierSearchTotal": 0
+      }
+    }
+  ],
+  "modality": "MR",
+  "studyInstanceUid": "2.25.229071468363111776111665054408984245704",
+  "verification": {
+    "identityState": "MATCHED",
+    "completenessState": "VERIFIED_COMPLETE",
+    "expectedCount": 20,
+    "verifiedCount": 20,
+    "receivedCount": 20,
+    "transmittedCount": 20
+  },
+  "fhirTimingsMs": {
+    "Patient/read": 3.7,
+    "Patient/search": 4.2,
+    "ImagingStudy/read": 17.7,
+    "DiagnosticReport/search": 4.9,
+    "DiagnosticReport/read": 5.4
+  },
+  "result": "SUCCESS"
+}

@@ -5,16 +5,16 @@
         "loginStatus":  200,
         "rendered":  true,
         "render":  {
-                       "canvases":  2,
-                       "distinctColours":  41,
-                       "w":  256,
-                       "h":  256
+                       "canvases":  1,
+                       "distinctColours":  9,
+                       "w":  1115,
+                       "h":  842
                    },
-        "renderSeconds":  2.12,
+        "renderSeconds":  3.708,
         "gatewayRequests":  68,
         "directOrthancRequests":  0,
         "failedRequests":  [
-                               "403 http://127.0.0.1:8080/dicom-web/studies?00100020=NH10001\u0026limit=101\u0026offset=0\u0026fuzzymatching=false\u0026includefield=00081030%2C"
+                               "403 http://127.0.0.1:8080/dicom-web/studies?00100020=UIU1UQD\u0026limit=101\u0026offset=0\u0026fuzzymatching=false\u0026includefield=00081030%2C"
                            ],
         "jsErrors":  [
 
@@ -34,11 +34,11 @@
                        "w":  1115,
                        "h":  842
                    },
-        "renderSeconds":  3.169,
+        "renderSeconds":  3.261,
         "gatewayRequests":  24,
         "directOrthancRequests":  0,
         "failedRequests":  [
-                               "403 http://127.0.0.1:8080/dicom-web/studies?00100020=NH10002\u0026limit=101\u0026offset=0\u0026fuzzymatching=false\u0026includefield=00081030%2C"
+                               "403 http://127.0.0.1:8080/dicom-web/studies?00100020=NHA3B77\u0026limit=101\u0026offset=0\u0026fuzzymatching=false\u0026includefield=00081030%2C"
                            ],
         "jsErrors":  [
 
@@ -58,16 +58,16 @@
                        "w":  1115,
                        "h":  842
                    },
-        "renderSeconds":  3.274,
+        "renderSeconds":  3.494,
         "gatewayRequests":  5,
         "directOrthancRequests":  0,
         "failedRequests":  [
-                               "403 http://127.0.0.1:8080/dicom-web/studies?00100020=NH10003\u0026limit=101\u0026offset=0\u0026fuzzymatching=false\u0026includefield=00081030%2C"
+                               "403 http://127.0.0.1:8080/dicom-web/studies?00100020=NHA685D\u0026limit=101\u0026offset=0\u0026fuzzymatching=false\u0026includefield=00081030%2C"
                            ],
         "jsErrors":  [
 
                      ],
-        "jsHeapUsedMB":  31,
+        "jsHeapUsedMB":  26,
         "notice":  "ImageFlow demonstration · synthetic data · NOT for diagnostic use",
         "screenshot":  "D:\\Image Flow\\docs\\evidence\\phase9-12\\screenshots\\ohif-dx-1440x900.png"
     }

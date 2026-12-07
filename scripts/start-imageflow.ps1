@@ -16,7 +16,8 @@ try {
         if ($rc -ne 0) { throw 'backend build failed' }
     }
     $pidFile = Join-Path $LocalState 'backend.pid'
-    if ((Test-Path $pidFile) -and (Get-Process -Id (Get-Content $pidFile) -ErrorAction SilentlyContinue)) { Write-Ok 'ImageFlow backend already running'; exit 0 }
+    if (Get-OwnedProcess $pidFile 'backend') { Write-Ok 'ImageFlow backend already running'; exit 0 }
+    Remove-Item $pidFile -ErrorAction SilentlyContinue
     if (-not (Test-PortFree 8080)) { throw 'port 8080 is in use' }
     foreach ($k in 'ORTHANC_PASSWORD', 'IMAGEFLOW_DB_PASSWORD', 'POSTGRES_OWNER_PASSWORD', 'IMAGEFLOW_SIMULATOR_API_KEY', 'IMAGEFLOW_DEMO_PASSWORD') {
         if (-not $envv[$k]) { throw "$k missing in .env" }

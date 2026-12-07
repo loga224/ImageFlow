@@ -10,7 +10,9 @@ try {
     Assert-Secret $cfg
     Initialize-DataDir $cfg
     $pidFile = Join-Path $LocalState 'orthanc\orthanc.pid'
-    if ((Test-Path $pidFile) -and (Get-Process -Id (Get-Content $pidFile) -ErrorAction SilentlyContinue)) { Write-Ok "Orthanc already running (PID $(Get-Content $pidFile))"; exit 0 }
+    $running = Get-OwnedProcess $pidFile 'orthanc'
+    if ($running) { Write-Ok "Orthanc already running (PID $($running.Id))"; exit 0 }
+    Remove-Item $pidFile -ErrorAction SilentlyContinue   # stale (e.g. after a reboot the PID may belong to another program)
     foreach ($p in 4242, 8042) { if (-not (Test-PortFree $p)) { throw "port $p is already in use; stop the other process or change the configuration" } }
     $runDir = Join-Path $LocalState 'orthanc'; $logDir = Join-Path $runDir 'logs'
     $storage = Join-Path $cfg.DataDir 'orthanc\storage'; $index = Join-Path $cfg.DataDir 'orthanc\index'

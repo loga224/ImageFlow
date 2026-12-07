@@ -1,10 +1,10 @@
-# Stops only the Orthanc process started by start-orthanc.ps1 (PID file). Never touches other processes.
+# Stops only the Orthanc process started by start-orthanc.ps1. The PID file is trusted only if the PID still belongs to
+# ImageFlow's Orthanc.exe (PIDs are reused after reboots); unrelated processes are never touched.
 . "$PSScriptRoot\common.ps1"
 $pidFile = Join-Path $LocalState 'orthanc\orthanc.pid'
 if (-not (Test-Path $pidFile)) { Write-Host 'Orthanc is not running (no PID file).'; exit 0 }
-$procId = [int](Get-Content $pidFile)
-$p = Get-Process -Id $procId -ErrorAction SilentlyContinue
-if ($p -and $p.ProcessName -eq 'Orthanc') { Stop-Process -Id $procId; $p.WaitForExit(15000) | Out-Null; Write-Ok "Orthanc (PID $procId) stopped" }
-elseif ($p) { Write-Fail "PID $procId belongs to '$($p.ProcessName)', not Orthanc; not stopping it"; exit 1 }
-else { Write-Host "Orthanc process $procId no longer running." }
+$p = Get-OwnedProcess $pidFile 'orthanc'
+if ($p) { Stop-Process -Id $p.Id; $p.WaitForExit(15000) | Out-Null; Write-Ok "Orthanc (PID $($p.Id)) stopped" }
+else { Write-Host "Orthanc is not running (stale PID file removed; the recorded PID is not ImageFlow's Orthanc)." }
 Remove-Item $pidFile -ErrorAction SilentlyContinue
+exit 0

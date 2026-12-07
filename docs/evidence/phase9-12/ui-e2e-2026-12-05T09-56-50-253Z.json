@@ -1,49 +1,49 @@
 {
- "startedAt": "2026-12-05T05:16:40.036Z",
+ "startedAt": "2026-12-05T09:56:11.546Z",
  "steps": [
   {
    "step": "1 technician signs in through the login form",
    "ok": true,
-   "seconds": 1.375,
+   "seconds": 0.96,
    "detail": "Hello, Vikram"
   },
   {
    "step": "2 wrong password is rejected with a message",
    "ok": true,
-   "seconds": 0.531,
+   "seconds": 0.301,
    "detail": "Username or password is incorrect, or the account is temporarily locked after repeated failures."
   },
   {
    "step": "3 technician signs in again",
    "ok": true,
-   "seconds": 0.916,
+   "seconds": 0.896,
    "detail": "Hello, Vikram"
   },
   {
    "step": "4 technician registers a fictional patient via the form",
    "ok": true,
-   "seconds": 1.732,
+   "seconds": 1.118,
    "detail": {
     "title": "MENON, Asha",
-    "id": "c62482c9-5f9b-45a9-b758-91ab79553c85"
+    "id": "9d883a05-0482-49f2-be56-ed9456714e31"
    }
   },
   {
    "step": "5 technician creates a CT order from the patient profile",
    "ok": true,
-   "seconds": 0.637,
+   "seconds": 0.644,
    "detail": {
     "toast": "Order ORD-5015 createdAccession ACC-5015 · CT Chest",
     "orderNumber": "ORD-5015",
     "accession": "ACC-5015",
-    "id": "8aafe4b4-5155-4de4-bf29-3e5d2210c9eb",
+    "id": "d5e260ec-b556-43d9-9595-66db2f2e5a8d",
     "status": "SCHEDULED"
    }
   },
   {
    "step": "6 simulator sends the CT study by real C-STORE (job file from the order)",
    "ok": true,
-   "seconds": 3.364,
+   "seconds": 3.197,
    "detail": [
     "Note: C-STORE responses are the receiver's claims; completeness is verified against the PACS, not here.",
     "Transmission result reported to ImageFlow (HTTP 200)"
@@ -52,29 +52,29 @@
   {
    "step": "7 study appears, linked and verified complete (polled through the API the UI uses)",
    "ok": true,
-   "seconds": 3.784,
+   "seconds": 1.091,
    "detail": {
-    "id": "7080e311-f0b95c13-99fbc7db-a9d2fb29-3fe5b53c",
-    "seconds": 3.784,
+    "id": "1c28bd7a-35ec27b0-5e796863-6c9262cb-6e27ec3c",
+    "seconds": 1.091,
     "counts": "64/64"
    }
   },
   {
    "step": "8 technician sees the study detail: Linked + Verified complete, 64/64/64",
    "ok": true,
-   "seconds": 0.715,
+   "seconds": 0.713,
    "detail": "64/64/64"
   },
   {
    "step": "9 radiologist signs in; study is on the worklist",
    "ok": true,
-   "seconds": 1.899,
+   "seconds": 1.928,
    "detail": "ACC-5015"
   },
   {
    "step": "10 radiologist opens the integrated viewer; OHIF renders the CT via the gateway",
    "ok": true,
-   "seconds": 3.756,
+   "seconds": 3.761,
    "detail": {
     "distinctColours": 13
    }
@@ -82,48 +82,48 @@
   {
    "step": "11 radiologist creates, writes and saves a draft report",
    "ok": true,
-   "seconds": 1.218,
-   "detail": "Saved 5 Dec, 10:47"
+   "seconds": 0.92,
+   "detail": "Saved 5 Dec, 15:26"
   },
   {
    "step": "12 radiologist finalizes the report (confirmation dialog); it becomes read-only",
    "ok": true,
-   "seconds": 0.508,
+   "seconds": 0.551,
    "detail": "final"
   },
   {
    "step": "13 requesting doctor signs in and reads the final report",
    "ok": true,
-   "seconds": 1.861,
+   "seconds": 1.87,
    "detail": true
   },
   {
    "step": "14 order shows REPORTED for the requesting doctor",
    "ok": true,
-   "seconds": 0.629,
+   "seconds": 0.692,
    "detail": "Reported"
   },
   {
    "step": "15 requesting doctor opens the FHIR DiagnosticReport in the UI and copies the JSON",
    "ok": true,
-   "seconds": 1.017,
+   "seconds": 0.984,
    "detail": "DiagnosticReport final, references ImagingStudy"
   },
   {
    "step": "16 FHIR Patient + ImagingStudy + DiagnosticReport retrieved by the requesting doctor",
    "ok": true,
-   "seconds": 0.033,
+   "seconds": 0.038,
    "detail": {
-    "patient": "c62482c9-5f9b-45a9-b758-91ab79553c85",
-    "study": "7080e311-f0b95c13-99fbc7db-a9d2fb29-3fe5b53c",
+    "patient": "9d883a05-0482-49f2-be56-ed9456714e31",
+    "study": "1c28bd7a-35ec27b0-5e796863-6c9262cb-6e27ec3c",
     "instances": 64,
-    "report": "6d8bb9ca-9b1f-4d71-b1dc-e12c698fa8b1"
+    "report": "c1ca378b-8aeb-417c-a262-ee431aac02ad"
    }
   },
   {
    "step": "17 a different referring doctor cannot open the study or its FHIR records (not found, no data shown)",
    "ok": true,
-   "seconds": 1.87,
+   "seconds": 1.652,
    "detail": {
     "ui": "Not found",
     "fhir": {
@@ -137,50 +137,50 @@
   {
    "step": "18 technician creates a second order; the modality sends it WITHOUT the issuer (mismatch)",
    "ok": true,
-   "seconds": 3.477,
+   "seconds": 4.665,
    "detail": {
     "orderNumber": "ORD-5016",
     "accession": "ACC-5016",
-    "uid": "2.25.6612836489770358856111586791238787090",
-    "studyId": "839dff87-fb121ccb-715fad24-73f8fe0a-10520210"
+    "uid": "2.25.12261022810811013623096122576809972091",
+    "studyId": "f3f35d45-f5b25cbd-d1597b9c-bdbf2543-0f7ed80b"
    }
   },
   {
    "step": "19 mismatched study appears in the reconciliation queue as \"Missing issuer\"",
    "ok": true,
-   "seconds": 5.001,
-   "detail": "839dff87-fb121ccb-715fad24-73f8fe0a-10520210"
+   "seconds": 3.173,
+   "detail": "f3f35d45-f5b25cbd-d1597b9c-bdbf2543-0f7ed80b"
   },
   {
    "step": "20 technician links it in the Resolve panel (candidate by exact ID, valid order, reason) -> Linked manually",
    "ok": true,
-   "seconds": 1.073,
+   "seconds": 1.419,
    "detail": "Linked manually"
   },
   {
    "step": "21 a second mismatched study for the same accession is rejected through the dialog (hidden, audited)",
    "ok": true,
-   "seconds": 4.853,
+   "seconds": 5.071,
    "detail": "REJECTED"
   },
   {
    "step": "22 the manually linked study reaches the radiology worklist (images verified complete)",
    "ok": true,
-   "seconds": 1.792,
+   "seconds": 1.832,
    "detail": "ACC-5016"
   }
  ],
- "patient": "UIC8PNF",
+ "patient": "UIYPZZ7",
  "order": {
   "toast": "Order ORD-5015 createdAccession ACC-5015 · CT Chest",
   "orderNumber": "ORD-5015",
   "accession": "ACC-5015",
-  "id": "8aafe4b4-5155-4de4-bf29-3e5d2210c9eb",
+  "id": "d5e260ec-b556-43d9-9595-66db2f2e5a8d",
   "status": "SCHEDULED"
  },
  "study": {
-  "id": "7080e311-f0b95c13-99fbc7db-a9d2fb29-3fe5b53c",
-  "seconds": 3.784,
+  "id": "1c28bd7a-35ec27b0-5e796863-6c9262cb-6e27ec3c",
+  "seconds": 1.091,
   "counts": "64/64"
  },
  "result": "SUCCESS",
